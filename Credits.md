@@ -1,7 +1,7 @@
 *If I forgot you here, contact me and I'll add your name.*
 + AHP_Person for the original code.bin
 + Normmatt for the original load.bin
-+ yellows8 for answering my questions
++ yellows8 for browser, menuhax and answering my questions
 + b1l1s for being fucking amazing
 + mid-kid for letting us use his channel
 + Gelex for being fucking amazing
@@ -21,4 +21,7 @@
 + felipejfc for the a9lhax web compiler
 + AuroraWright for SafeA9LHInstaller
 + d0k3 for OTPHelper, Decrypt9WIP, and EmuNAND9
++ smea for the homebrew launcher
++ Plailect for the Guide
++ Maorninja for rewritting the guide
 + all of [#Cakey on Freenode](http://webchat.freenode.net/?channels=%23Cakey) for being awesome
