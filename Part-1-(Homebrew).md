@@ -17,6 +17,8 @@ If you are using a game for hacks, you will need to enter HomeBrew Launcher usin
 
 #### Instructions
 
+**For 9.9.0 to 10.5.0**
+
 1. Copy the contents of the `starter` folder in `starter.zip` to the root of your SD card
 2. Open the theme menu, change your theme to any other theme, then switch back. This will initialize the theme data and is required
 3. Launch the Settings application
@@ -24,6 +26,9 @@ If you are using a game for hacks, you will need to enter HomeBrew Launcher usin
 5. Change the time to `00:00`
 6. Launch the browser, then open the browser settings as fast as possible
 7. Scroll to the bottom and Initialize Savedata (it also may be called Clear All Save Data) as fast as possible
+
+**For 9.0 to 10.5.0**
+
 8. Navigate to `http://yls8.mtheall.com/3dsbrowserhax_auto.php` on your 3DS (if you get a slider, zoom all the way in on it, then tap the very right edge of it; this can take quite a few tries)
 9. Your console should load the homebrew menu
 10. Open the menuhax_manager application
