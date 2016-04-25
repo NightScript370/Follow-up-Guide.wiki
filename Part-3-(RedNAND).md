@@ -72,8 +72,9 @@ Part 4 and part 5 will be discussing how to get Arm9Loaderhax. You will get 100%
 
 Congratulations. You have setup Luma3DS to autoboot into Emunand.
 
-You can Hold Select to see the Luma3DS settings
-You can Hold L to load CFW SysNand
-You can Hold Start to load the Boot Settings
+You can Hold Select to see the Luma3DS settings.   
+You can Hold L to load CFW SysNand    
+You can Hold Start to load the Boot Settings    
+You can hold Down on the D-Pad to load normal SysNAND    
 
-If you want to install ARM9LoaderHax, just delete the boot.3dsx and rename hbld.3dsx to boot.3dsx
+If you want to install ARM9LoaderHax, just delete the boot.3dsx and rename hbld.3dsx to boot.3dsx and continue with Part 4 and 5
