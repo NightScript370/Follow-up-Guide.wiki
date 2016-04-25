@@ -1,7 +1,7 @@
-[Home](https://github.com/Plailect/Guide/wiki)    
-[FAQ](https://github.com/Plailect/Guide/wiki/FAQ)    
-[Troubleshooting](https://github.com/Plailect/Guide/wiki/Troubleshooting)    
-**[Get Started](https://github.com/Plailect/Guide/wiki/Get-Started)**
+[Home](https://github.com/Maorninja/Guide/wiki)    
+[FAQ](https://github.com/Maorninja/Guide/wiki/FAQ)    
+[Troubleshooting](https://github.com/Maorninja/Guide/wiki/Troubleshooting)    
+[Get Started](https://github.com/Maorninja/Guide/wiki/Get-Started)**
 
 
 [OTP Info](https://github.com/Maorninja/Guide/wiki/OTP-Info)    
