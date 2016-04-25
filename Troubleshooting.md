@@ -4,48 +4,33 @@ If you are unable to boot your 3DS, please look for the section relevant to you,
 
 **If you still cannot solve your issue and need to reach out for help, please upload all relevant .log files from the root of your SD card to [Up1](https://up1.ca/), then come for help prepared with a detailed description of your problem and what you've tried.**
 
-## <a name="ts_bs_rednand" />Boot into blackscreen after downgrade to 9.2
-
-1. Try booting without your SD card.
-   a. Boot without your SD card.
-   b. If it loads, insert your SD card and change your theme.
-   c. Redo Part 1
-   d. If it still doesn't boot, try recovery mode
-2. Boot into recovery mode
-   a. Make sure you either have cubic ninja or smash bros (New 3DS only), or ocarina of time or Pokemon: Super mystery dungeon with either a powersave or another hacked 3DS
-   b. Hold L+R+A+Up on the D-pad while the system is powered of
-   c. Power on your 3DS while you're holding the buttons.
-   d. Accept the Update
-   e. Get into the Homebrew launcher and downgrade
-   f. If recovery doesn't work, you have a bricked 3DS
-
 ## <a name="ts_bs_rednand" />RedNAND installation failed
 
 Try doing one of these steps:
 
-1. Format using windows (Will not work on 32/64+ GB SD card)
-   a. Insert your SD card into your PC and backup your SD card. It will be deleted in the following steps.
-   b. Enter the folder called "This PC" (On Windows 7 and below, it will be called My Computer).
-   c. Right click on your SD card and press Format. **Be very careful that you pick the correct drive as this may corrupt your files/Computer.**
-   d. File system should be FAT32.
-   e. Click format.
-   f. Now try doing Step 8 on part 3 (RedNand)
-   g. If it still doesn't work, try step 3 of this guide (Step #2 is mainly for 64+ GB formatting so if you do Step 2 of this guide, you wasted your time.)
-2. Format using FAT32 Format (Mainly for 32/64+ GB SD cards)
-   a. Download http://fat32-format.en.softonic.com/
-   b. Insert your SD card into your PC and backup your SD card. It will be deleted in the following steps.
-   c. Select your SD card drive. **Be very careful that you pick the correct drive as this may corrupt your files/Computer.**
-   d. Click Format.
-   e. Now try doing Step 8 on part 3 (RedNand)
-   f. If it still doesn't work, try step 3 of this guide
-3. Formatting using Gateway.
-   a. Find the latest version http://www.gateway-3ds.com/downloads/
-   b. Insert your SD card into your PC and backup your SD card. It will be deleted in the following steps.
-   c. Find the launcher.dat and extract that to the root of your SD card
-   d. On your 3DS go to this website: http://www.reboot.ms/3ds/load.html?Launcher.dat
-   e. Scroll all the way until it says Format Emunand.
-   f. If it works, continue with step 10 of the tutorial
-   g. If after this, it still doesn't work, your SD card is corrupted. Try getting a new one.
+1. Format using windows (Will not work on 32/64+ GB SD card)      
+   a. Insert your SD card into your PC and backup your SD card. It will be deleted in the following steps.      
+   b. Enter the folder called "This PC" (On Windows 7 and below, it will be called My Computer).        
+   c. Right click on your SD card and press Format. **Be very careful that you pick the correct drive as this may corrupt your files/Computer.**       
+   d. File system should be FAT32.     
+   e. Click format.     
+   f. Now try doing Step 8 on part 3 (RedNand)     
+   g. If it still doesn't work, try step 3 of this guide (Step #2 is mainly for 64+ GB formatting so if you do Step 2 of this guide, you wasted your time.)     
+2. Format using FAT32 Format (Mainly for 32/64+ GB SD cards)     
+   a. Download http://fat32-format.en.softonic.com/     
+   b. Insert your SD card into your PC and backup your SD card. It will be deleted in the following steps.     
+   c. Select your SD card drive. **Be very careful that you pick the correct drive as this may corrupt your files/Computer.**     
+   d. Click Format.     
+   e. Now try doing Step 8 on part 3 (RedNand)     
+   f. If it still doesn't work, try step 3 of this guide     
+3. Formatting using Gateway.     
+   a. Find the latest version http://www.gateway-3ds.com/downloads/     
+   b. Insert your SD card into your PC and backup your SD card. It will be deleted in the following steps.       
+   c. Find the launcher.dat and extract that to the root of your SD card         
+   d. On your 3DS go to this website: http://www.reboot.ms/3ds/load.html?Launcher.dat       
+   e. Scroll all the way until it says Format Emunand.        
+   f. If it works, continue with step 10 of the tutorial         
+   g. If after this, it still doesn't work, your SD card is corrupted. Try getting a new one.        
 
 ## <a name="ts_bs_rednand" />Black screen on RedNAND boot
 
@@ -135,16 +120,19 @@ I screwed up in an old version of the guide and had users backup before updating
    1. Power off your 3DS by holding down the power button.
    2. Take out the SD card.
    3. Power on the 3DS.
-   4. When the home menu appears, reinsert your SD card.
-2. If you have a hardmod and a NAND backup, flash the backup back to SysNAND.
+   4. When the home menu appears, reinsert your SD card.     
+   5. *9.2.0 downgrade only* Uninstall menuhax by changing the theme and changing it back     
+   6. *9.2.0 downgrade only* Reinstall menuhax (Follow Part 1)      
+2. If you have a hardmod and a NAND backup, flash the backup back to SysNAND. (Not for 9.2.0 downgrade)
 3. Try booting into recovery mode and updating your system.    
    *This probably will not work for an Old 3DS downgraded to 2.1.0*    
-   **This will BRICK a New 3DS downgraded to 2.1.0**
+   **This will BRICK a New 3DS downgraded to 2.1.0.**
    1. Power off your 3DS by holding down the power button.
    2. Hold L+R+A+Up.
    3. Power on the 3DS.
-   4. If you enter safe mode, update your 3DS *only if you have an entrypoint for the latest FW version and it is possible to downgrade from it* and attempt the downgrade again.
-4. Your 3DS may be bricked. For real time support, contact me or any other channel operator at [#3dshacks on Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4).
+   4. If you enter safe mode, update your 3DS *only if you have an entrypoint for the latest FW version (Cubic Ninja, LOZ:OOT, Smash, Pokemon: Super mystery dungeon) and it is possible to downgrade from it* and attempt the downgrade again.
+
+4. Your 3DS may be bricked. For real time support, contact Plailect or any other channel operator at [#3dshacks on Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4).
 
 ## <a name="ts_sys_a9lh" />Black screen on SysNAND boot after installing arm9loaderhax
 
@@ -164,7 +152,7 @@ I screwed up in an old version of the guide and had users backup before updating
    1. Rename `/arm9loaderhax.bin`, if it exists, to something else.
    2. Place the `arm9loaderhax.bin` from the archive linked above in your SD root.
    3. Insert your SD card into your 3DS and power on.
-   4. Press A. Your 3DS should power off; this means arm9loaderhax is working and something else is broken; your device is **not** bricked.
+   4. After 30 seconds, press A. Your 3DS should power off; this means arm9loaderhax is working and something else is broken; your device is **not** bricked.
 3. Your 3DS may be bricked. For real time support, contact me or any other channel operator at [#3dshacks on Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4).
 
 ## <a name="ts_sys_blue" />Blue screen on boot (bootrom error)
