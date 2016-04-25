@@ -6,8 +6,6 @@ If your SysNAND is ever broken, you have a bricked system, but if your RedNAND i
 
 RedNAND, since it is completely separate from your SysNAND, can be updated to the latest version, allowing you to play all games on an exploited system.
 
-**Unfortunately, RedNAND has its own set of [drawbacks](https://www.reddit.com/r/3dshacks/comments/49qj9w/arm9loaderhax_if_you_dont_like_sysnand_permahax/d0ud80d), which is why we only take advantage of it for the purpose of safely getting our OTP before setting up arm9loaderhax and CFW SysNAND, which is far superior.**
-
 This part of the guide will take you through the process of setting up RedNAND and a CFW on your SD card and device, then through the process of formatting one of the NANDs to unlink them from each other.
 
 Note that the terms EmuNAND and RedNAND refer to slightly different implementations of [the same concept](http://3dbrew.org/wiki/NAND_Redirection).
@@ -30,23 +28,24 @@ Note that the terms EmuNAND and RedNAND refer to slightly different implementati
 4. Reinsert your SD card into your 3DS, then get into the Homebrew Launcher through the entrypoint of your choice
 5. Open EmuNAND9 **(This can sometimes take a few tries - if you still can't get it to work after quite a few, you can rerun the downgrade to make sure everything worked properly)**
 6. Select the "Complete RedNAND setup" option
-9. Ignore the `starter.bin` prompt and press A to continue
-9. Confirm and wait for it to finish
-8. Press Select on the main menu to eject your SD card
-9. Put your SD card in your computer, then copy all your files back into it
-10. Reinsert your SD card into your 3DS, then press Start to reboot
-11. Get into the Homebrew Launcher through the entrypoint of your choice
-12. Open Luma3DS
+7. Ignore the `starter.bin` prompt and press A to continue
+8. Confirm and wait for it to finish
+(If this fails or gives you an error do NOT continue; you should follow the troubleshooting guide)
+9. Press Select on the main menu to eject your SD card
+10. Put your SD card in your computer, then copy all your files back into it. You might notice that it has less space. Thats because Emunand is installed on a unalocated patition on your SD card.
+11. Reinsert your SD card into your 3DS, then press Start to reboot
+12. Get into the Homebrew Launcher through the entrypoint of your choice
+13. Open Luma3DS
 14. Activate "Show current NAND in System Settings"
 15. Press Start to boot RedNAND (you must launch Luma3DS from the Homebrew Launcher every time you want to boot RedNAND)
-13. If you boot into the home menu, you have successfully launched RedNAND
-16. Reboot into SysNAND and get into the Homebrew Launcher through the entrypoint of your choice (menuhax will always launch the Homebrew Launcher from SysNAND)
-17. Open TinyFormat
-18. Press Y to format your SysNAND (Don't worry, everything is still saved on RedNAND)
-19. Go through initial setup without linking your Nintendo Network ID, you want it to remain linked only to RedNAND to prevent issues
-19. Reinstall menuhax on SysNAND as the format will have removed it
-14. Boot RedNAND
-14. Open System Settings
-13. **If you do not see "Emu" in front of the version number, then you are not on RedNAND. DO NOT UPDATE, FIND WHAT WENT WRONG**
-10. Update your **RedNAND** to the latest version using system settings (**Once you exit System Settings / Data Management you will be returned to SysNAND, make sure to enter back into RedNAND before updating!**)
-15. As your 3DS is setup right now, you must launch Luma3DS from the Homebrew Launcher every time you want to boot RedNAND; by the end of the guide you will boot into CFW SysNAND by default instead of SysNAND
+16. If you boot into the home menu, you have successfully launched RedNAND
+17. Reboot into SysNAND and get into the Homebrew Launcher through the entrypoint of your choice (menuhax will always launch the Homebrew Launcher from SysNAND)
+18. Open TinyFormat
+19. Press Y to format your SysNAND (Don't worry, everything is still saved on RedNAND)
+20. Go through initial setup without linking your Nintendo Network ID, you want it to remain linked only to RedNAND to prevent issues
+21. Reinstall menuhax on SysNAND as the format will have removed it
+22. Boot RedNAND
+23. Open System Settings
+24. **If you do not see "Emu" in front of the version number, then you are not on RedNAND. DO NOT UPDATE, FIND WHAT WENT WRONG**
+25. Update your **RedNAND** to the latest version using system settings (**Once you exit System Settings / Data Management you will be returned to SysNAND, make sure to enter back into RedNAND before updating!**)
+26. As your 3DS is setup right now, you must launch Luma3DS from the Homebrew Launcher every time you want to boot RedNAND; by the end of the guide you will boot into CFW SysNAND by default instead of SysNAND
