@@ -7,7 +7,7 @@
 This guide is designed to help a user take a completely unmodified 3DS from full stock
 firmware to arm9loaderhax powered custom firmware (which allows almost full control of the device for things such as installing software to the home menu).
 
-**There has been some confusion among users about what devices they own and their names. See [this](https://github.com/Plailect/Guide/wiki/Device-Info) page for images of each kind of 3DS.**
+**There has been some confusion among users about what devices they own and their names. See [this](https://github.com/Plailect/Guide/wiki/Device-Info) page for images of each kind of 3DS. a NEW 3DS (XL) has a 2nd circle pad and the ZL and ZR shoulder buttons. A 2DS has 1 speaker and no 3D.**
 
 This guide will work on New 3DS, Old 3DS, and 2DS in the EUR, JAP, or USA regions on firmware 10.7.0 or below.
 
@@ -23,7 +23,7 @@ A large part of this guide is lengthy NAND dumps and downgrades, so the entire p
 
 C, K, and T regions may be able to switch to U, E, or J temporarily but that is outside of the scope of this guide.
 
-This guide was written by me with the process refined and software developed by the fine folks over at [#Cakey on Freenode](http://webchat.freenode.net/?channels=%23Cakey). See the credits page for the full credits, this guide would not exist without them.
+This guide was written by Plailect (Rewritten by maorninja) with the process refined and software developed by the fine folks over at [#Cakey on Freenode](http://webchat.freenode.net/?channels=%23Cakey). See the credits page for the full credits, this guide would not exist without them.
 
 Sha256Sum | Zip File
 :---: | :---:
