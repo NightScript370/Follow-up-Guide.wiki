@@ -69,7 +69,7 @@ Part 4 and part 5 will be discussing how to get Arm9Loaderhax. You will get 100%
 39. Rename the boot.3dsx to boot2.3dsx
 40. Extract CTRBootManager to the root of your SD card.
 41. Replace the boot.cfg with this one: https://github.com/maorninja/CTRBootManager-for-Autoboot-Luma3DS/archive/1.1.zip
-42. 
+42. Eject your SD card and insert it into your computer
 
 Congratulations. You have setup Luma3DS to autoboot into Emunand.
 
