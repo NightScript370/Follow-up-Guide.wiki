@@ -50,7 +50,7 @@ Although a partially downgraded system may show 9.2.0 as the system version, you
 14. When you have booted, change your theme to anything else, then change it back to remove the old menuhax version
 14. Reinstall menuhax using browserhax and the HomeBrew Launcher (you do not need to reconfigure, just press install in menuhax_manager)
 
-** 9.0 to 10.7.0 (downgraded to 9.2)**
+**9.0 to 10.7.0 (downgraded to 9.2)**
 
 15. Check the system settings, you should be on 9.2.0
 16. Launch the Homebrew Launcher using the entrypoint of your choice (such as menuhax)
