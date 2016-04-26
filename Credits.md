@@ -1,7 +1,7 @@
 *If I forgot you here, contact me and I'll add your name.*
 + AHP_Person for the original code.bin
 + Normmatt for the original load.bin
-+ yellows8 for browser, menuhax and answering my questions
++ yellows8 for browserhax, menuhax and answering my questions
 + b1l1s for being fucking amazing
 + mid-kid for letting us use his channel
 + Gelex for being fucking amazing
