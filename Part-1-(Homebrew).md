@@ -1,12 +1,12 @@
-The Homebrew Launcher has many different entrypoints, or methods of launching. The most common is browserhax, which launches the Homebrew Launcher using nothing more than the included browser. This can then be used to install menuhax, which lets you hold a button while the console is booting up to launch the Homebrew Launcher before the rest of the system starts.
+The Homebrew Launcher has many different entrypoints, or methods of launching. The most common is browserhax, which launches the Homebrew Launcher using nothing more than the included browser. This can then be used to install menuhax, which lets you hold a button while the console is booting up to launch the Homebrew Launcher.
 
-If you are between versions 9.0.0 and 9.8.0, you should follow this guide, but you can skip changing the date and time in the beginning.
+If you are between versions 9.0.0 and 9.8.0, follow this guide, but skip changing the date and time in the beginning.
 
 If you are between versions 9.9.0 and 10.5.0, you should follow this guide as written.
 
 If you are between versions 10.6.0 and 10.7.0, you can find instructions for using ninjhax (requires Cubic Ninja) [here](http://smealum.github.io/ninjhax2/), or instructions for using oot3dhax (requires Ocarina of Time 3D and either a powersaves or another 3DS which has the HomeBrew Launcher) [here](https://github.com/yellows8/oot3dhax), or instructions for using supermysterychunkhax (requires Pokemon Super Mystery Dungeon and either a powersaves or another 3DS which has the HomeBrew Launcher) [here](https://smd.salthax.org/). Browserhax and menuhax were patched with 10.6.0 and will no longer work.
 
-If you are below version 9.0.0, you can find instructions for updating to 9.2.0-20 [here](https://github.com/Plailect/Guide/wiki/9.2.0-Update). Browserhax does not support versions below 9.0.0.
+If you are below version 9.0.0, you can find instructions for updating to 9.2.0-20 [here](https://github.com/Plailect/Guide/wiki/9.2.0-Update). Browserhax does not support versions below 9.0.0. Do not attempt to update using a game cart as browserhax won't work. If you did already do so, you'll need to use ninjihax, oothax, or supermysterychunkhax. See above.
 
 If you are using a game for hacks, you will need to enter HomeBrew Launcher using it instead of browserhax or menuhax while on 10.6.0/10.7.0. After completing the initial 9.2.0 downgrade, you no longer need the game to complete the rest of the guide.
 
@@ -17,10 +17,11 @@ If you are using a game for hacks, you will need to enter HomeBrew Launcher usin
 
 #### Instructions
 
-**For 9.9.0 to 10.5.0**
-
-1. Copy the contents of the `starter` folder in `starter.zip` to the root of your SD card
+1. Copy the contents of the `starter` folder in `starter.zip` to the root of your SD card, and eject your SD card.
 2. Open the theme menu, change your theme to any other theme, then switch back. This will initialize the theme data and is required
+
+**For 9.9 to 10.5 only**(Doing this on 9.0-9.8 is useless)
+
 3. Launch the Settings application
 4. Change the date to `January 1, 2000`
 5. Change the time to `00:00`
