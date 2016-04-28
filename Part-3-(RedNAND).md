@@ -54,29 +54,30 @@ Note that the terms EmuNAND and RedNAND refer to slightly different implementati
 
 Part 4 and part 5 will be discussing how to get Arm9Loaderhax. You will get 100% boot rate, Fast boot time, no need for Emunand, CFW sysnand, and even unbricking a console without hardmod. You will need to downgrade to 2.1, flash Emunand to SysNAND, Get the OTP, restore console before we messed with it, Complying OTP, Installing A9LH, Flash Emunand to SysNAND, and delete Emunand. It is optional but recommended. This will take a few hours of your time. If, however, you do not want this but want to autoboot into Luma3DS, there are some extra steps. There is some negative side effects like not being able to play smash and Monster Hunter 4 ultimate on a old 3DS, and installing DSI/GBA games on both EmuNand and sysnand.
 
-27. Go into menuhax settings and change from type 1 to type 2.
-28. Hold the Down button and tap the touch screen.
-29. Exit Menuhax and open Luma3DS. *Hold L while booting into Luma3DS*
-30. You will see Menuhax load up. Do not worry, were booting up Luma3DS sysnand.
-31. Select FBI and install the CIA version.
-32. Press start and press A and Down at the same time.
-33. If you see FBI, congratulations.
+27. Go into menuhax settings and change from type 1 to type 2.     
+28. Hold the Down button and tap the touch screen.     
+29. Exit Menuhax and open Luma3DS. *Hold L while booting into Luma3DS*     
+30. You will see Menuhax load up. Do not worry, were booting up Luma3DS sysnand.      
+31. Select FBI and install the CIA version.       
+32. Press start and press A and Down at the same time.        
+33. If you see FBI, congratulations.       
 34. Reboot and do the same for EmuNand
-35. Shut down your 3DS and connect your SD card to your Computer.
-36. Download CTRBootManager: https://gbatemp.net/attachments/ctrbootmanager-1-9-zip.40188/
-37. Rename your boot.3dsx to hbld.3dsx
-38. Extract the boot.3dsx from Luma3DS to the root of your SD card.
-39. Rename the boot.3dsx to boot2.3dsx
-40. Extract CTRBootManager to the root of your SD card.
-41. Replace the boot.cfg with this one: https://github.com/maorninja/CTRBootManager-for-Autoboot-Luma3DS/archive/1.1.zip
+35. Shut down your 3DS and connect your SD card to your Computer.   
+36. Download [my CFW zip file](https://www.dropbox.com/s/y7vrroq46yil9j1/boot.zip?dl=0) **9.2.0 USA only**
+37. I am in middle of complying for 9.1/9.0 and other regions. Please be patient
+38. Extract it to the root of your SD card    
 42. Eject your SD card and insert it into your computer
 
 Congratulations. You have setup Luma3DS to autoboot into Emunand.
 
-You can Hold Select to see the Luma3DS settings.   
-You can Hold L to load CFW SysNand    
-You can Hold Start to load the Boot Settings    
-You can hold Down on the D-Pad to load normal SysNAND    
-You can use FBI to install some cia
+You can now Hold Select to see the Luma3DS settings.   
+You can now Hold L to load CFW SysNand    
+You can now Hold X to load Brahma2    
+You can now Hold Y to load EmuNAND9    
+You can now Hold Start to load Decrypt9WIP    
+You can now Hold B to load The homebrew launcher    
+You can now Hold Left on the D-Pad to load the Boot Settings    
+You can now hold Down on the D-Pad to load normal SysNAND    
+You can now use FBI to install some cia's
 
-If you want to install ARM9LoaderHax, just delete the boot.3dsx and rename hbld.3dsx to boot.3dsx and continue with Part 4 and 5
+If you want to install ARM9LoaderHax, delete the menuhax payload in ftbrony **Very important. Do not remove it in the PC** And go install menuhax again with the real payload.
