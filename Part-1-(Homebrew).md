@@ -6,9 +6,10 @@ If you are between versions 9.9.0 and 10.5.0, you should follow this guide as wr
 
 If you are between versions 10.6.0 and 10.7.0, you can find instructions for using 
 
-* ninjhax (requires Cubic Ninja) [here](http://smealum.github.io/ninjhax2/),
-* oot3Dhax(requires Ocarina of Time 3D and either a powersaves or another 3DS which has the HomeBrew Launcher) [here](https://github.com/yellows8/oot3dhax),
-*supermysterychunkhax (requires Pokemon Super Mystery Dungeon and either a powersaves or another 3DS which has the HomeBrew Launcher) [here](https://smd.salthax.org/).
+* [ninjhax](http://smealum.github.io/ninjhax2/) (requires Cubic Ninja),
+* [oot3Dhax](https://github.com/yellows8/oot3dhax) (requires The legend of Zelda: Ocarina of Time 3D and either a powersaves or another 3DS which has the HomeBrew Launcher),
+* [supermysterychunkhax](https://smd.salthax.org/) (requires Pokemon: Super Mystery Dungeon and either a powersaves or another 3DS which has the HomeBrew Launcher).
+* Smashhax (Requires a new 3DS and a version of smash bros.) If you have access to exploits above, use it instead. This will require extra tools
 
 Browserhax and menuhax were patched with 10.6.0 and will no longer work.
 
