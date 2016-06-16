@@ -1,4 +1,4 @@
-READ THIS
+[READ THIS](https://github.com/Plailect/PlaiSysUpdater/issues/8#issuecomment-218588857)
 
 All variations of sysUpdater, not just PlaiSysUpdater, has a very small chance of causing a "soft brick" once the downgrade is complete and the device reboots. This will cause the system to boot directly to the Nintendo error screen instructing users to power off the device.
 
