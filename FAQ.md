@@ -1,5 +1,5 @@
 + <a name="faq_latestfw" />**Q:** *I am on the latest firmware version, is my device hackable?*    
-  **A:** Normally the answer is no, but at the time of writing the latest version (10.7.0) is hackable as long as you have a compatible game.
+  **A:** Do a Hardmod.
 
 + <a name="faq_updatecfw" />**Q:** *How do I update CakesFW / Luma3DS?*    
   **A:** Usually you just have to copy the latest version to your SD card and overwrite the old version, although the release notes for each may contain additional instructions.
