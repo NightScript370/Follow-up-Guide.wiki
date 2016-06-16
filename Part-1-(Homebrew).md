@@ -7,7 +7,7 @@ If you are using a game for hacks, you will need to enter HomeBrew Launcher usin
 #### Instructions
 
 3. Launch the Settings application
-4. On the Top Screen, on the bottom right, they'll be a number. Write it down.
+4. On the Top Screen, on the bottom right, there will be a number. Write it down.
 
 <table>
 <tr>
