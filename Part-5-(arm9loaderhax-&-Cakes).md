@@ -20,7 +20,7 @@ We will also setup the ability to launch Decrypt9 from arm9loaderhax, giving us 
 * The latest release of [BootCtr9](https://github.com/hartmannaf/BootCtr9/releases/)
 * The latest release of [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases)
 * The latest release of [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
-* The latest release of [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)
+* The latest **Stable** release of [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases/tag/v1.5.2)
 * The latest release of [Uncart for arm9loaderhax](https://github.com/AuroraWright/uncart/releases)
 * The latest release of [CakesFW](https://github.com/mid-kid/CakesForeveryWan/releases) (just the .zip file)
 * *New 3DS:*
@@ -68,7 +68,7 @@ We will also setup the ability to launch Decrypt9 from arm9loaderhax, giving us 
 17. Go to "Select Patches"
 15. Deactivate the "Enable EmuNAND" patch if it is active
 14. Activate the "Block FIRM partition updates" and "Disable Signature Checks" patches, then press Start to continue     
-**(MAKE SURE YOU SELECT THE BLOCK FIRM PARTITION UPDATES PATCH OR THE NEXT SYSTEM UPDATE WILL BRICK YOU)**
+**(MAKE SURE YOU SELECT THE BLOCK FIRM PARTITION UPDATES PATCH OR THE NEXT SYSTEM UPDATE WILL BRICK YOU ON N3DS. O3DS WILL LOOSE A9LH.)**
 15. Select "More options"
 16. Select "Toggleable options"
 17. Select "Enable autoboot (Press L to enter the menu)"
