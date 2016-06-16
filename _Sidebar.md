@@ -15,7 +15,7 @@
 [Part 4 - Getting the OTP](https://github.com/Maorninja/Guide/wiki/Part-4-(Getting-the-OTP))    
 [Part 5 - arm9loaderhax](https://github.com/Maorninja/Guide/wiki/Part-5-(arm9loaderhax))     
 
-[9.2.0 Update](https://github.com/maorninja/Guide/wiki/9.2.0-Update-(4.0-to-8.0))    
+[9.2.0 Update](https://github.com/maorninja/Guide/wiki/9.2.0-Update)    
 [Region Changing](https://github.com/Maorninja/Guide/wiki/Region-Changing)      
 [Hardmod Downgrade](https://github.com/Maorninja/Guide/wiki/Hardmod-Downgrade/)      
   
