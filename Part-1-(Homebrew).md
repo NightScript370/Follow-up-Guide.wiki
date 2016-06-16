@@ -17,33 +17,48 @@ If you are below version 9.0.0, you can find instructions for updating to 9.2.0-
 
 If you are using a game for hacks, you will need to enter HomeBrew Launcher using it instead of browserhax or menuhax while on 10.6.0/10.7.0. After completing the initial 9.2.0 downgrade, you no longer need the game to complete the rest of the guide.
 
-#### What you need
-
-+ The Homebrew [Starter Kit](http://smealum.github.io/ninjhax2/starter.zip)
-+ An internet connection setup on your 3DS
-
 #### Instructions
 
-1. Copy the contents of the `starter` folder in `starter.zip` to the root of your SD card, and eject your SD card.
-2. Open the theme menu, change your theme to any other theme, then switch back. This will initialize the theme data and is required
-
-**For 9.9 to 10.5 only**(Doing this on 9.0-9.8 is useless)
-
 3. Launch the Settings application
-4. Change the date to `January 1, 2000`
-5. Change the time to `00:00`
-6. Launch the browser, then open the browser settings as fast as possible
-7. Scroll to the bottom and Initialize Savedata (it also may be called Clear All Save Data) as fast as possible
+4. On the Top Screen, on the bottom right, they'll be a number. Write it down.
 
-**For 9.0 to 10.5.0**
 
-8. Navigate to `http://yls8.mtheall.com/3dsbrowserhax_auto.php` on your 3DS (if you get a slider, zoom all the way in on it, then tap the very right edge of it; this can take quite a few tries)
-9. Your console should load the homebrew menu
-10. Open the menuhax_manager application
-11. Press A to install, it may show some errors but that's fine as long as it shows "Success" towards the end
-12. Go back to the main menuhax_manager menu, then select "Configure/check haxx trigger..."
-13. Press A to continue, then select "Type1"
-14. Hold down on the D-Pad, then tap the touch screen; this is the recommended button to use for launching menuhax in this guide because it does not interfere with any other functions of tools we will be using
-15. Go back to the main menuhax_manager menu, then press B, followed by Start to exit back into the Homebrew Launcher
-16. Use the Start button to reboot
-17. You can now hold D-Pad down while the system is booting to launch the homebrew menu
+
+<table>
+<tr>
+<td>
+If your last version number is less then 20
+</td>
+<td>
+Do one of the following exploits:<br><br>
+<ul>
+<li>
+<a href="http://smealum.github.io/ninjhax2/">Ninjhax</a> (requires Cubic Ninja)<br>
+</li>
+<li>
+<a href="https://gbatemp.net/threads/397194/">smashbroshax</a> (requires Super Smash Bros. and <strong>only works on New 3DS</strong>) </li>
+<li>
+<a href="https://github.com/yellows8/oot3dhax">oot3dhax</a> (requires Ocarina of Time 3D and either a powersaves or another 3DS which has the HomeBrew Launcher)<br>
+</li>
+<li>
+<a href="https://smd.salthax.org/">supermysterychunkhax</a> (requires Pokemon Super Mystery Dungeon and another 3DS which has the HomeBrew Launcher)</li>
+<li>
+<a href="http://plutooo.github.io/freakyhax/">freakyhax</a> (requires Freakyforms Deluxe)</li>
+<li>
+<a href="http://mrnbayoh.github.io/basehaxx/">basehaxx</a> (requires Pokemon Omega Ruby/Alpha Sapphire ver 1.0/1.4 with the ability to have a secret base and another 3DS which has the HomeBrew Launcher)</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td>9.0 to 9.8</td>
+<td><a href="https://github.com/maorninja/Guide/wiki/Part-1-Homebrew-(9.0-to-9.8)">See here</a></td>
+</tr>
+<tr>
+<td>9.9 to 10.1</td>
+<td><a href="https://github.com/maorninja/Guide/wiki/Part-1-Homebrew-(9.9-to-10.1)">See here</a></td>
+</tr>
+<tr>
+<td>10.2 to 10.5</td>
+<td><a href="https://github.com/maorninja/Guide/wiki/Part-1-Homebrew-(10.2-to-10.5)">See here</a></td>
+</tr>
+</table>
