@@ -35,15 +35,15 @@ Do one of the following exploits:<br><br>
 </td>
 </tr>
 <tr>
-<td>9.0 to 9.8</td>
+<td>9.0 to 9.8 O3DS</td>
 <td><a href="https://github.com/maorninja/Guide/wiki/Part-1-Homebrew-(9.0-to-9.8)">See here</a></td>
 </tr>
 <tr>
-<td>9.9 to 10.1</td>
+<td>9.9 to 10.1 O3DS</td>
 <td><a href="https://github.com/maorninja/Guide/wiki/Part-1-Homebrew-(9.9-to-10.1)">See here</a></td>
 </tr>
 <tr>
-<td>10.2 to 10.5</td>
+<td>10.2 to 10.5 O3DS/9.9 to 10.5 N3DS</td>
 <td><a href="https://github.com/maorninja/Guide/wiki/Part-1-Homebrew-(10.2-to-10.5)">See here</a></td>
 </tr>
 <tr>
