@@ -38,6 +38,9 @@ Do one of the following exploits:<br><br>
 <td>9.0 to 9.8 O3DS</td>
 <td><a href="https://github.com/maorninja/Guide/wiki/Part-1-Homebrew-(9.0-to-9.8)">See here</a></td>
 </tr>
+<td>9.0 to 9.8 N3DS</td>
+<td><a href="https://github.com/maorninja/Guide/wiki/Part-1-Homebrew-(9.0-to-9.8) N3DS">See here</a></td>
+</tr>
 <tr>
 <td>9.9 to 10.1 O3DS</td>
 <td><a href="https://github.com/maorninja/Guide/wiki/Part-1-Homebrew-(9.9-to-10.1)">See here</a></td>
@@ -67,9 +70,7 @@ Do one of the following exploits:<br><br>
 <a href="http://plutooo.github.io/freakyhax/">freakyhax</a> (requires Freakyforms Deluxe)</li>
 <li>
 <a href="http://mrnbayoh.github.io/basehaxx/">basehaxx</a> (requires Pokemon Omega Ruby/Alpha Sapphire ver 1.0/1.4 with the ability to have a secret base and another 3DS which has the HomeBrew Launcher)</li>
-</ul><br><br>
-
-Browserhax and menuhax were patched with 10.6.0 and will no longer work.
+</ul><br><br>Browserhax and menuhax were patched with 10.6.0 and will no longer work.<br><br>If you are on version 11.0.0, you MUST have used a hardmod downgrade to successfully complete Part 2 later.
 </td>
 </tr>
 </table>
