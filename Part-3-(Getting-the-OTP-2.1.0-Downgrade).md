@@ -128,7 +128,6 @@ Upon booting 2.1.0, we use a browser-based arm9 kernel exploit ("2xrsa" by Bilis
 11. Backup `otp.bin` to multiple locations (such as online file storage)
 
 ##### Section IV - Restoring the System
-**Old 3DS: If you have no NAND backup, or you had a 2.1.0 system, update to 4.0.0 using a game cart and follow [This guide](https://github.com/Maorninja/Guide/wiki/9.2.0-Update).
 2. Copy your `sysNAND_original.bin` backup from Section I to the root of your SD card
 2. Reinsert your SD card into your 3DS then press B to return to the main menu
 3. Go to "NAND Backup & Restore"
