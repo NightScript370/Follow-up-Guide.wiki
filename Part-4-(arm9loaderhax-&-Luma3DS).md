@@ -126,7 +126,7 @@ Screeninit arm9loaderhax payloads turn on the screen before handing control over
 6. Press Select on the main menu to eject your SD card
 9. Put your SD card in your computer, then copy all your files back into it
 
-Section VI - Finalizing setup
+#####Section VI - Finalizing setup
 
 1. Reinsert your SD card into your 3DS
 2. From EmuNAND Manager Options, make a backup of SysNAND to sysNAND.bin
