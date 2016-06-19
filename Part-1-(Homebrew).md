@@ -70,7 +70,7 @@ Do one of the following exploits:<br><br>
 <a href="http://plutooo.github.io/freakyhax/">freakyhax</a> (requires Freakyforms Deluxe)</li>
 <li>
 <a href="http://mrnbayoh.github.io/basehaxx/">basehaxx</a> (requires Pokemon Omega Ruby/Alpha Sapphire ver 1.0/1.4 with the ability to have a secret base and another 3DS which has the HomeBrew Launcher)</li>
-</ul>Browserhax and menuhax were patched with 10.6.0 and will no longer work.<br><br>**If you are on version 11.0.0, you MUST have used a hardmod downgrade to successfully complete Part 2 later.**
+</ul>Browserhax and menuhax were patched with 10.6.0 and will no longer work.<br><br><strong>If you are on version 11.0.0, you MUST have used a hardmod downgrade to successfully complete Part 2 later.</strong>
 </td>
 </tr>
 </table>
