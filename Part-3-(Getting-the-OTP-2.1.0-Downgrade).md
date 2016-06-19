@@ -118,8 +118,8 @@ Upon booting 2.1.0, we use a browser-based arm9 kernel exploit ("2xrsa" by Bilis
 
 *(On 2DS at 2.1.0, the screen being stretched is normal)*
 
-1. **Copy emergency_SecureInfo_A, emergency_movable.sed, emergency_title.db, emergency_ticket.db, NCSD_header_[o/n]3ds.bin, and firm0firm1.xorpad from the root of your SD card to a safe location on your computer and back them up to multiple locations (such as online file storage); they do not replace NAND backups, but in the event of lost backups could save you from total data loss (after further research and development is completed) **
-2.Delete emergency_SecureInfo_A, emergency_movable.sed, emergency_title.db, emergency_ticket.db, NCSD_header_[o/n]3ds.bin, and firm0firm1.xorpad from the root of your SD card
+1. **Copy emergency_SecureInfo_A, emergency_movable.sed, emergency_title.db, emergency_ticket.db, NCSD_header_[o/n]3ds.bin, and firm0firm1.xorpad from the root of your SD card to a safe location on your computer and back them up to multiple locations (such as online file storage); they do not replace NAND backups, but in the event of lost backups could save you from total data loss (after further research and development is completed)**
+2. Delete emergency_SecureInfo_A, emergency_movable.sed, emergency_title.db, emergency_ticket.db, NCSD_header_[o/n]3ds.bin, and firm0firm1.xorpad from the root of your SD card
 1. Go to `http://dukesrg.github.io/2xrsa.html?arm11.bin` on your 3DS
 2. OTPHelper will launch, then select the "Dump otp.bin (0x100)" option
 3. Press Select on the main menu to eject your SD card
