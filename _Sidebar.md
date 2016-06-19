@@ -10,9 +10,9 @@
 
 
 [Part 1 - Homebrew](https://github.com/Maorninja/Guide/wiki/Part-1-(Homebrew))        
-[Part 2 - RedNAND](https://github.com/Maorninja/Guide/wiki/Part-3-(RedNAND))    
-[Part 3 - Getting the OTP](https://github.com/Maorninja/Guide/wiki/Part-4-(Getting-the-OTP))    
-[Part 4 - arm9loaderhax](https://github.com/Maorninja/Guide/wiki/Part-5-(arm9loaderhax))     
+[Part 2 - RedNAND](https://github.com/Maorninja/Guide/wiki/Part-2-(RedNAND))    
+[Part 3 - Getting the OTP](https://github.com/Maorninja/Guide/wiki/Part-3-(Getting-the-OTP))    
+[Part 4 - arm9loaderhax](https://github.com/Maorninja/Guide/wiki/Part-4-(arm9loaderhax))     
 
 [9.2.0 Update](https://github.com/maorninja/Guide/wiki/9.2.0-Update)    
 [9.2.0 Downgrade](https://github.com/maorninja/Guide/wiki/9.2.0-Downgrading)    
