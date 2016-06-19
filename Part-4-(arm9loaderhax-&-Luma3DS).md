@@ -103,7 +103,7 @@ Screeninit arm9loaderhax payloads turn on the screen before handing control over
 
 1. Hold L+Select on boot.
 2. Press `SELECT`
-3. Put your SD card in your computer and delete `luma\payloads\Select_ShadowNAND.bin\`
+3. Put your SD card in your computer and delete `luma\payloads\Select_ShadowNAND.bin` and the `homebrew\` folder
 4. Put your SD card back into your 3DS
 
 ##### Section V - Copying RedNAND data to SysNAND
