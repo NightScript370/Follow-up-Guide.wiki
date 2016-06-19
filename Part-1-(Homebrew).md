@@ -26,7 +26,7 @@ Do one of the following exploits:<br><br>
 <a href="https://github.com/yellows8/oot3dhax">oot3dhax</a> (requires Ocarina of Time 3D and either a powersaves or another 3DS which has the HomeBrew Launcher)<br>
 </li>
 <li>
-<a href="https://smd.salthax.org/">supermysterychunkhax</a> (requires Pokemon Super Mystery Dungeon and another 3DS which has the HomeBrew Launcher) (Not recommended as this updates you to 9.9)</li>
+<a href="https://smd.salthax.org/">supermysterychunkhax</a> (requires Pokemon Super Mystery Dungeon and another 3DS which has the HomeBrew Launcher) (Not recommended as this updates you to 9.9 in USA/10.2 in EUR)</li>
 <li>
 <a href="http://plutooo.github.io/freakyhax/">freakyhax</a> (requires Freakyforms Deluxe)</li>
 <li>
@@ -36,18 +36,18 @@ Do one of the following exploits:<br><br>
 </tr>
 <tr>
 <td>9.0 to 9.8 O3DS</td>
-<td><a href="https://github.com/maorninja/Guide/wiki/Part-1-Homebrew-(9.0-to-9.8)">See here</a></td>
+<td><a href="https://github.com/maorninja/Guide/wiki/Part-1-Homebrew-(9.0-to-9.8)">Browser</a> or <a href="https://github.com/maorninja/Guide/wiki/Part-1-(Homebrew)-(9.0-to-9.8-N3DS-and-O3DS)">QR code</a></td>
 </tr>
 <td>9.0 to 9.8 N3DS</td>
-<td><a href="https://github.com/maorninja/Guide/wiki/Part-1-Homebrew-(9.0-to-9.8) N3DS">See here</a></td>
+<td><a href="https://github.com/maorninja/Guide/wiki/Part-1-Homebrew-(9.0-to-9.8) N3DS">Browser</a> or <a href="https://github.com/maorninja/Guide/wiki/Part-1-(Homebrew)-(9.0-to-9.8-N3DS-and-O3DS)">QR code</a></td>
 </tr>
 <tr>
 <td>9.9 to 10.1 O3DS</td>
-<td><a href="https://github.com/maorninja/Guide/wiki/Part-1-Homebrew-(9.9-to-10.1)">See here</a></td>
+<td><a href="https://github.com/maorninja/Guide/wiki/Part-1-Homebrew-(9.9-to-10.1)">Browser</a> or <a href="https://github.com/maorninja/Guide/wiki/Part-1-(Homebrew)-(9.9-to-10.5)">QR code</a></td>
 </tr>
 <tr>
 <td>10.2 to 10.5 O3DS<br>and<br>9.9 to 10.5 N3DS</td>
-<td><a href="https://github.com/maorninja/Guide/wiki/Part-1-Homebrew-(10.2-to-10.5)">See here</a></td>
+<td><a href="https://github.com/maorninja/Guide/wiki/Part-1-Homebrew-(10.2-to-10.5)">Browser</a> or <a href="https://github.com/maorninja/Guide/wiki/Part-1-(Homebrew)-(9.9-to-10.5)">QR code</a></td>
 </tr>
 <tr>
 <td>
@@ -57,7 +57,7 @@ Do one of the following exploits:<br><br>
 Do one of the following exploits:<br><br>
 <ul>
 <li>
-<a href="http://smealum.github.io/ninjhax2/">Ninjhax</a> (requires Cubic Ninja)<br>
+<a href="http://smealum.github.io/ninjhax2/">Ninjhax</a> (requires Cubic Ninja)(Unstable on 11.0)<br>
 </li>
 <li>
 <a href="https://gbatemp.net/threads/397194/">smashbroshax</a> (requires Super Smash Bros. and <strong>only works on New 3DS</strong>) (Not recommended as this needs some extra tools) </li>
@@ -65,12 +65,12 @@ Do one of the following exploits:<br><br>
 <a href="https://github.com/yellows8/oot3dhax">oot3dhax</a> (requires Ocarina of Time 3D and either a powersaves or another 3DS which has the HomeBrew Launcher)<br>
 </li>
 <li>
-<a href="https://smd.salthax.org/">supermysterychunkhax</a> (requires Pokemon Super Mystery Dungeon and another 3DS which has the HomeBrew Launcher) (Not recommended as this updates you to 9.9)</li>
+<a href="https://smd.salthax.org/">supermysterychunkhax</a> (requires Pokemon Super Mystery Dungeon and another 3DS which has the HomeBrew Launcher)</li>
 <li>
 <a href="http://plutooo.github.io/freakyhax/">freakyhax</a> (requires Freakyforms Deluxe)</li>
 <li>
 <a href="http://mrnbayoh.github.io/basehaxx/">basehaxx</a> (requires Pokemon Omega Ruby/Alpha Sapphire ver 1.0/1.4 with the ability to have a secret base and another 3DS which has the HomeBrew Launcher)</li>
-</ul><br><br>Browserhax and menuhax were patched with 10.6.0 and will no longer work.<br><br>If you are on version 11.0.0, you MUST have used a hardmod downgrade to successfully complete Part 2 later.
+</ul>Browserhax and menuhax were patched with 10.6.0 and will no longer work.<br><br>**If you are on version 11.0.0, you MUST have used a hardmod downgrade to successfully complete Part 2 later.**
 </td>
 </tr>
 </table>
