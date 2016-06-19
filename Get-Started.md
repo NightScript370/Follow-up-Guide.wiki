@@ -12,7 +12,7 @@ If you need to format a brand new SD card, you can use [this](http://www.ridgecr
 
 *The following applies to all devices:*
 
-**If you already have a CFW setup on any version between 9.0.0 and 9.2.0, change menuhax to type 1, set your menuhax trigger to D-Pad down, then start the guide at Part 4.**
+**If you already have a CFW setup on any version between 9.0.0 and 9.2.0, change menuhax to type 1, set your menuhax trigger to D-Pad down, then start the guide at Part 3.**
 
 If your version is below 9.0.0, follow the instructions on the "9.2.0 Update" page to update directly to 9.2.0. 
 
@@ -22,6 +22,6 @@ If your version is between 9.0.0 and 9.2.0, start on "Part 1 - Homebrew" and fol
 
 If your version is between 9.3.0 and 10.7.0, start on "Part 1 - Homebrew" and do 9.2.0 downgrade before doing part 2.
 
-If your version is 11.0.0, you must do a hardmod downgrade.
+**If your version is 11.0.0, you must do a hardmod downgrade.**
 
-**If you followed an old version of this guide that did not include Updated SysNAND and want to switch to Updated SysNAND + Luma3DS, just restore your SysNAND from a pre-arm9loaderhax SysNAND backup *(such as `sysNAND_original.bin`)* using Decrypt9 and follow all of Part 5.**
+**If you followed an old version of this guide that did not include Updated SysNAND and want to switch to Updated SysNAND + Luma3DS, just restore your SysNAND from a pre-arm9loaderhax SysNAND backup *(such as `sysNAND_original.bin`)* using Decrypt9 and follow all of Part 4.**
