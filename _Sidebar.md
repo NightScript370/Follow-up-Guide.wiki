@@ -19,4 +19,4 @@
 [Region Changing](https://github.com/maorninja/Guide/wiki/Region-Changing)      
 [Hardmod Downgrade](https://github.com/maorninja/Guide/wiki/Hardmod-Downgrade/)      
   
-[Credits](https://github.com/Maorninja/Guide/wiki/Credits)    
+[Credits](https://github.com/maorninja/Guide/wiki/Credits)    
