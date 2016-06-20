@@ -78,7 +78,7 @@ We will also setup the ability to launch HourGlass9 from arm9loaderhax, giving u
 
 If everything has gone according to plan, arm9loaderhax will be installed to your device, you will have a CIA installer, and you'll be able to launch the Homebrew Launcher from an icon on your home menu. Your device will now automatically launch into EmuNAND.
 
-You will no longer be able to boot without the SD card in, that is normal. (With ShadowNAND, it will show a message. In the future, you can boot without the SD card)    
+You will no longer be able to boot without the SD card in, that is normal.    
 You will now boot EmuNAND by default.    
 You can now hold Select on boot to launch the Luma3DS configuration menu.    
 You can now hold Start on boot to launch HourGlass9, a full featured NAND tool.    
