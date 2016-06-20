@@ -7,6 +7,10 @@ This will install [Delebile's Fork](https://github.com/delebile/arm9loaderhax) o
 
 **If you currently have Updated SysNAND + Cakes/Updated SysNAND + Luma3DS and want to switch to Gateway, just follow "Preparatory work" and "Part 2"**
 
+**Don't update your SysNAND or you will brick on N3DS/O3DS will lose arm9loaderhax**
+
+There is a special Arm9LoaderHax installer for Gateway. However, we will not be using that [for the following reasons](https://gbatemp.net/entry/psa-dont-use-gateways-arm9loaderhax-installation-tools.11242/)
+
 We will also setup the ability to launch HourGlass9 from arm9loaderhax, giving us the ability to unbrick our SysNAND from situations that would normally brick us by restoring from backup.
 
 #### What you need
@@ -24,6 +28,8 @@ We will also setup the ability to launch HourGlass9 from arm9loaderhax, giving u
 * The Gateway [arm9loaderhax.bin](http://www95.zippyshare.com/v/dUmGiuMw/file.html) file
 * The latest **Stable** release of [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases/tag/v1.5.2)
 * The latest release of [Uncart for arm9loaderhax](https://github.com/AuroraWright/uncart/releases)
+* The 9.9.0 Update files for your Device and region (look it up on google/bing)
+* The latest release of [HxD](https://mh-nexus.de/en/downloads.php?product=HxD)
 
 #### Instructions
 
@@ -46,6 +52,15 @@ We will also setup the ability to launch HourGlass9 from arm9loaderhax, giving u
 2. Copy your `emuNAND_original.bin` backups from Section I to the root of your SD card
 3. Copy over `launcher.dat` from the Gateway 3DS zip to the root of your SD card
 4. Copy over the `arm9loaderhax.bin` file to the `a9lh` folder on your SD card
+
+##### Section II - Editing Homemenu
+
+1. Get the Home Menu title: It should be:     
+0004003000009802 for EUR,      
+0004003000008F02 for USA or       
+0004003000008202 for JPN consoles.      
+2. Open the hex editor and go to offset 0x2F9C. Change 2 bytes to FF FF (to change version number to 65535). This way you can avoid Home Menu updates. Alternatively, you can change the bytes to 60 00, 64 00 or 6C 00 for EUR, USA and JPN menus respectively to safely update EmuNAND in the future without the fear to screw it up. Save the modifications.
+3. Copy the edited home menu to the root of your SD card.
 
 ##### Section II - Installing arm9loaderhax
 
@@ -73,6 +88,10 @@ We will also setup the ability to launch HourGlass9 from arm9loaderhax, giving u
 5. Delete sysNAND-A9LHAX.bin and sysNAND-A9LHAX.bin.sha from your SD card
 6. Reinsert your SD card into your 3DS then press Start to reboot
 7. Update your Emunand to the latest version using system settings (if it is not already)
+8. Open Health and Safety (which is now FBI)
+9. Select "SD"
+10. Navigate to the edited home menu and press A to install
+14. Reboot!
 8. Open Health and Safety (which is now FBI)
 9. Select "SD"
 10. Navigate to hblauncher_loader.cia and press A to install
