@@ -5,13 +5,12 @@ It can convert Multiple roms at 1 go :)
 
 #####Why a guide if it's so simple?
 Why are there guides for everything?, for example internet for dummies, etc...
-A guide with ugly taken pictures and badly taken screenshots sometimes say more then 1000+ words!
 
 So let's start
 
 #####What you need
 
-The latest release of [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases)
+The latest release of [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases)      
 The latest release of [3DS Simple CIA Converter](https://gbatemp.net/attachments/3ds-simple-cia-converter-v4-3-rar.46661/)
 
 ##Instructions
