@@ -4,19 +4,19 @@
 **[Get Started](https://github.com/Maorninja/Guide/wiki/Get-Started)**
 
 
-[OTP Info](https://github.com/Maorninja/Guide/wiki/OTP-Info)    
-[NAND Size](https://github.com/Maorninja/Guide/wiki/NAND-Size)    
-[Device Info](https://github.com/Maorninja/Guide/wiki/Device-Info)    
+[OTP Info](https://github.com/maorninja/Guide/wiki/OTP-Info)    
+[NAND Size](https://github.com/maorninja/Guide/wiki/NAND-Size)    
+[Device Info](https://github.com/maorninja/Guide/wiki/Device-Info)    
 
 
-[Part 1 - Homebrew](https://github.com/Maorninja/Guide/wiki/Part-1-(Homebrew))        
-[Part 2 - RedNAND](https://github.com/Maorninja/Guide/wiki/Part-2-(RedNAND))    
+[Part 1 - Homebrew](https://github.com/maorninja/Guide/wiki/Part-1-(Homebrew))        
+[Part 2 - RedNAND](https://github.com/maorninja/Guide/wiki/Part-2-(RedNAND))    
 [Part 3 - Getting the OTP](https://github.com/maorninja/Guide/wiki/Part-3-(Getting-the-OTP-2.1.0-Downgrade))    
 [Part 4 - arm9loaderhax](https://github.com/Maorninja/Guide/wiki/Part-4-(arm9loaderhax))     
 
 [9.2.0 Update](https://github.com/maorninja/Guide/wiki/9.2.0-Update)    
 [9.2.0 Downgrade](https://github.com/maorninja/Guide/wiki/9.2.0-Downgrading)    
-[Region Changing](https://github.com/Maorninja/Guide/wiki/Region-Changing)      
-[Hardmod Downgrade](https://github.com/Maorninja/Guide/wiki/Hardmod-Downgrade/)      
+[Region Changing](https://github.com/maorninja/Guide/wiki/Region-Changing)      
+[Hardmod Downgrade](https://github.com/maorninja/Guide/wiki/Hardmod-Downgrade/)      
   
 [Credits](https://github.com/Maorninja/Guide/wiki/Credits)    
