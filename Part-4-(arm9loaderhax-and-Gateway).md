@@ -4,6 +4,10 @@ This will install [Delebile's Fork](https://github.com/delebile/arm9loaderhax) o
 
 **If you currently have Updated SysNAND + Cakes/Updated SysNAND + Luma3DS and want to switch to Gateway, just follow "Preparatory work" and "Part 2"**
 
+**Don't update your SysNAND or you will brick on N3DS/O3DS will lose arm9loaderhax**
+
+There is a special Arm9LoaderHax installer for Gateway. However, we will not be using that [for the following reasons](https://gbatemp.net/entry/psa-dont-use-gateways-arm9loaderhax-installation-tools.11242/)
+
 We will also setup the ability to launch HourGlass9 from arm9loaderhax, giving us the ability to unbrick our SysNAND from situations that would normally brick us by restoring from backup.
 
 #### What you need
