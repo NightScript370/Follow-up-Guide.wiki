@@ -1,7 +1,7 @@
-[Home](https://github.com/Maorninja/Guide/wiki)    
-[FAQ](https://github.com/Maorninja/Guide/wiki/FAQ)    
-[Troubleshooting](https://github.com/Maorninja/Guide/wiki/Troubleshooting)    
-**[Get Started](https://github.com/Maorninja/Guide/wiki/Get-Started)**
+[Home](https://github.com/maorninja/Guide/wiki)    
+[FAQ](https://github.com/maorninja/Guide/wiki/FAQ)    
+[Troubleshooting](https://github.com/maorninja/Guide/wiki/Troubleshooting)    
+**[Get Started](https://github.com/maorninja/Guide/wiki/Get-Started)**
 
 
 [OTP Info](https://github.com/maorninja/Guide/wiki/OTP-Info)    
