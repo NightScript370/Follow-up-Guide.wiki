@@ -78,7 +78,7 @@ Following this, we update the RedNAND, but not the SysNAND since we still need a
 18. Open TinyFormat
 19. Press Y to format your SysNAND (Don't worry, everything is still saved on RedNAND)
 20. Go through initial setup without linking your Nintendo Network ID, you want it to remain linked only to RedNAND to prevent issues
-21. Reinstall menuhax on SysNAND as the format will have removed it (Redo [Part 1](https://github.com/maorninja/Guide/wiki/Part-1-(Homebrew))
+21. Reinstall menuhax on SysNAND as the format will have removed it (Redo [Part 1](https://github.com/maorninja/Guide/wiki/Part-1-(Homebrew)))
 22. Boot RedNAND
 23. Open System Settings
 24. **If you do not see "Emu" in front of the version number, then you are not on RedNAND. DO NOT UPDATE, FIND WHAT WENT WRONG**
