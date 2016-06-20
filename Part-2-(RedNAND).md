@@ -46,15 +46,15 @@ Following this, we update the RedNAND, but not the SysNAND since we still need a
 
 4. Reinsert your SD card into your 3DS, then get into the Homebrew Launcher through the entrypoint of your choice
 5. Open EmuNAND9 **(This can sometimes take a few tries - if you still can't get it to work after quite a few, you can rerun the downgrade to make sure everything worked properly)**
-6. Select the "Complete RedNAND setup" option
+6. Select the "Complete RedNAND setup" option (If you plan on using Gateway A9LH, Do "Complete EmuNAND setup"
 7. Ignore the `starter.bin` prompt and press A to continue
 8. Confirm and wait for it to finish
 (If this fails or gives you an error do NOT continue; you should follow the troubleshooting guide)
 9. Press Select on the main menu to eject your SD card
-10. Put your SD card in your computer, then copy all your files back into it. You might notice that it has less space. Thats because Emunand is installed on a unalocated patition on your SD card.
+10. Put your SD card in your computer, then copy all your files back into it. You might notice that it has less space. That's because Emunand is installed on a unalocated patition on your SD card.
 11. Reinsert your SD card into your 3DS, then press Start to reboot
 
-** Section 3 - Luma Settings **
+**Section 3 - Luma Settings**
 
 12. Get into the Homebrew Launcher through the entrypoint of your choice
 13. Open Luma3DS
