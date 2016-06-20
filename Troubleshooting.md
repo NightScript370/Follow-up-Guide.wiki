@@ -35,6 +35,9 @@ Try doing one of these steps:
 ## <a name="ts_bs_rednand" />Black screen on RedNAND boot
 
 1. Restore a backup to RedNAND. *(You should have one of these)*
+2. Try resetting Luma's config and fix options
+   i. Delete /luma/config.bin from your SD card
+   ii. Set your options when it boots
 
 ## <a name="ts_otphelper_verify_fail" />OTPHelper fails to verify my NAND
 
