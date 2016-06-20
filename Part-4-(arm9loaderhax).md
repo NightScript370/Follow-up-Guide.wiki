@@ -19,4 +19,4 @@ Use [this](https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-&-Cakes
 Use [this](https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-and-Gateway)) link for Gateway. (Must Have FlashCart)         
 Use [this](https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-and-DSTWO)) link for DSTWO Plus. (Old 3DS only. Must have Flashcart)
 
-#### Be advised that AuReiNand has officially changed its name to Luma3DS.
+Be advised that AuReiNand has officially changed its name to Luma3DS.
