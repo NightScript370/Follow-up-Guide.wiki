@@ -56,9 +56,9 @@ We will also setup the ability to launch HourGlass9 from arm9loaderhax, giving u
 ##### Section II - Editing Homemenu
 
 1. Get the Home Menu title: It should be:     
-0004003000009802 for EUR,      
-0004003000008F02 for USA or       
-0004003000008202 for JPN consoles.      
+`0004003000009802` for EUR,      
+`0004003000008F02` for USA or       
+`0004003000008202` for JPN consoles.      
 2. Open the hex editor and go to offset 0x2F9C. Change 2 bytes to FF FF (to change version number to 65535). This way you can avoid Home Menu updates. Alternatively, you can change the bytes to 60 00, 64 00 or 6C 00 for EUR, USA and JPN menus respectively to safely update EmuNAND in the future without the fear to screw it up. Save the modifications.
 3. Copy the edited home menu to the root of your SD card.
 
