@@ -33,7 +33,7 @@ Following this, we update the RedNAND, but not the SysNAND since we still need a
 
 #### Instructions
 
-**Section I - Preperation**
+<h5>Section I - Preperation</h5>
 
 1. Copy both `slot0x11key96.bin` and `slot0x25keyX.bin` to the root of your SD card
 2. Copy the `Luma3DS.dat` file, the `3ds` folder, and the `luma` folder from the Luma3DS zip to the root of your SD card
@@ -42,7 +42,7 @@ Following this, we update the RedNAND, but not the SysNAND since we still need a
 5. Copy the `3ds` folder and the `FBI.cia` file from the FBI zip to the root your SD card
 3. **Backup every file on your SD card to a folder on your computer, all files will be deleted in the next step**
 
-**Section II - Backup**
+<h5>Section II - Backup</h5>
 
 16. Launch the Homebrew Launcher using the entrypoint of your choice (such as menuhax)
 17. Open EmuNAND9 **(This can sometimes take a few tries)**
@@ -52,7 +52,7 @@ Following this, we update the RedNAND, but not the SysNAND since we still need a
 22. You can delete `sysNAND.bin` from your SD card after copying it
 23. Reinsert your SD card into your 3DS, then press Start to reboot
 
-**Section III - RedNAND**
+<h5>Section III - RedNAND</h5>
 
 4. Reinsert your SD card into your 3DS, then get into the Homebrew Launcher through the entrypoint of your choice
 5. Open EmuNAND9 **(This can sometimes take a few tries - if you still can't get it to work after quite a few, you can rerun the downgrade to make sure everything worked properly)**
@@ -64,7 +64,7 @@ Following this, we update the RedNAND, but not the SysNAND since we still need a
 10. Put your SD card in your computer, then copy all your files back into it. You might notice that it has less space. That's because Emunand is installed on a unalocated patition on your SD card.
 11. Reinsert your SD card into your 3DS, then press Start to reboot
 
-**Section IV - Luma Settings**
+<h5>Section IV - Luma Settings</h5>
 
 12. Get into the Homebrew Launcher through the entrypoint of your choice
 13. Open Luma3DS
@@ -72,7 +72,7 @@ Following this, we update the RedNAND, but not the SysNAND since we still need a
 15. Press Start to boot RedNAND (you must launch Luma3DS from the Homebrew Launcher every time you want to boot RedNAND)
 16. If you boot into the home menu, you have successfully launched RedNAND
 
-**Section V - Unlinking**
+<h5>Section V - Unlinking</h5>
 
 17. Reboot into SysNAND and get into the Homebrew Launcher through the entrypoint of your choice (menuhax will always launch the Homebrew Launcher from SysNAND)
 18. Open TinyFormat
