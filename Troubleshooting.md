@@ -4,6 +4,34 @@ If you are unable to boot your 3DS, please look for the section relevant to you,
 
 **If you still cannot solve your issue and need to reach out for help, please upload all relevant .log files from the root of your SD card to [Up1](https://up1.ca/), then come for help prepared with a detailed description of your problem and what you've tried.**
 
+<h2>A browser based exploit is not working</h2>
+
+<p>Browser based exploits (such as browserhax or 2xrsa) are often unstable and crash frequently, but they can sometimes be fixed by doing the following steps.</p>
+
+<ol>
+<li>Open the browser, then open the browser settings
+
+<ol>
+<li>Scroll to the bottom and Initialize Savedata (it also may be called Clear All Save Data) </li>
+<li>Try the exploit again</li>
+</ol>
+</li>
+</ol>
+
+<h2>System boots directly SafeA9LHInstaller</h2>
+
+<p>You copied the wrong <code>arm9loaderhax.bin</code> file to your SD card (you were only supposed to copy the <code>3ds</code> folder and <code>SafeA9LHInstaller.dat</code> file from the SafeA9LHInstaller zip).</p>
+
+<ol>
+<li>Use the correct <code>arm9loaderhax.bin</code>
+
+<ol>
+<li>Copy <code>arm9loaderhax.bin</code> from the Luma3DS zip to the root of your SD card</li>
+<li>Reboot holding select and continue</li>
+</ol>
+</li>
+</ol>
+
 ## <a name="ts_bs_rednand" />RedNAND installation failed
 
 Try doing one of these steps:
