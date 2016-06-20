@@ -25,3 +25,5 @@ The Homebrew Launcher has many different entrypoints, or methods of launching. T
 15. Go back to the main menuhax_manager menu, then press B, followed by Start to exit back into the Homebrew Launcher
 16. Use the Start button to reboot
 17. You can now hold D-Pad down while the system is booting to launch the homebrew menu
+
+**You must downgrade to 9.2 to do Part 2**
