@@ -11,7 +11,7 @@ We will also setup the ability to launch HourGlass9 from arm9loaderhax, giving u
 * [data_input.zip](https://mega.nz/#!Qkth0BoI!pDgWMamN5cu6HZ91j238MNh7q5ROQKq-a6NLC7Q0dhU) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDZUVfWkJkYlM1UEU/view?usp=sharing))
 * [payload_input.zip](https://mega.nz/#!YhNRVZAB!Dyx315T174kdy9E3IyOfeXEek-L8262BJnozHHMcez4) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDRjh1eXZDRmhXWUk/view?usp=sharing))
 * [slotkey_input.zip](https://mega.nz/#!R0VQGDLJ!LIUoz_ErqmbXpOO2cBsmyG6KGCgBdR5xjOg7EPci5Ao) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDN0ZaTjFfQkpNc3M))
-*[boot_config.ini](https://gist.github.com/maorninja/f6f86b69f9ff82d0ee574ac46aaac0d3)
+* [boot_config.ini](https://gist.github.com/maorninja/f6f86b69f9ff82d0ee574ac46aaac0d3)
 * The latest release of [BootCTR9](https://github.com/hartmannaf/BootCtr9/releases)
 * The latest release of [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases)
 * The latest release of [HourGlass9](https://github.com/d0k3/Hourglass9/releases/)
