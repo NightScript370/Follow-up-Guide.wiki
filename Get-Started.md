@@ -10,6 +10,15 @@ The Old 3DS and 2DS are extremely similar devices internally. The only major dif
 
 If you need to format a brand new SD card, you can use [this](http://www.ridgecrop.demon.co.uk/index.htm?guiformat.htm) tool set to an Allocation Unit Size of 32K.
 
+The following guide is not mandatory but is recommended to make:
+
+1. On your PC, download chrome (If you haven't)
+2. Go to [this](https://github.com/maorninja/maorninja.github.io/blob/master/age-chrome-master.crx) link
+3. Right click "Raw" and press "Save Link As"
+4. Open the directory in which the files were downloaded
+5. Go to [this](chrome://extensions/) link
+6. Drag the downloaded file onto the website
+
 *The following applies to all devices:*
 
 **If you already have a CFW setup on any version between 9.0.0 and 9.2.0, change menuhax to type 1, set your menuhax trigger to D-Pad down, then start the guide at Part 3.**
