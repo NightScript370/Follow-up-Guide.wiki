@@ -62,7 +62,7 @@ We will also setup the ability to launch HourGlass9 from arm9loaderhax, giving u
 2. Open the hex editor and go to offset 0x2F9C. Change 2 bytes to FF FF (to change version number to 65535). This way you can avoid Home Menu updates. Alternatively, you can change the bytes to 60 00, 64 00 or 6C 00 for EUR, USA and JPN menus respectively to safely update EmuNAND in the future without the fear to screw it up. Save the modifications.
 3. Copy the edited home menu to the root of your SD card.
 
-##### Section II - Installing arm9loaderhax
+##### Section III - Installing arm9loaderhax
 
 12. Reinsert your SD card into your 3DS
 14. Get into the Homebrew Launcher on SysNAND through the entrypoint of your choice
@@ -72,14 +72,14 @@ We will also setup the ability to launch HourGlass9 from arm9loaderhax, giving u
 15. The installer will now install arm9loaderhax on your device (this is very fast)
 16. Hold L on boot to enter the Gateway menu. If you get a black screen, [follow this troubleshooting guide](https://github.com/maorninja/Guide/wiki/Troubleshooting#ts_sys_a9lh).
 
-##### Section V - Restore RedNAND
+##### Section IV - Restore RedNAND
 
 11. Shutdown holding Down+B, then open HourGlass9 from arm9loaderhax by holding Start on boot
 1. Go to "EmuNAND Backup/Restore..."
 2. Select "NAND Restore"
 3. Confirm and restore from `emuNAND_original.bin`
 
-#####Section VI - Finalizing setup
+#####Section V - Finalizing setup
 
 1. Reinsert your SD card into your 3DS
 2. From EmuNAND Manager Options, make a backup of SysNAND to sysNAND.bin
@@ -108,3 +108,5 @@ You can now hold Select on boot to launch the Luma3DS configuration menu.
 You can now hold Start on boot to launch HourGlass9, a full featured NAND tool.    
 You can now hold Y on boot to launch EmuNAND9, a full featured RedNAND and SD management tool.    
 You can now hold X on boot to launch Uncart, a tool for [converting a physical game cart](https://www.reddit.com/r/3dshacks/comments/40etaz/) to an installable file. (in the linked guide, replace Brahma with arm9loaderhax)      
+
+You can now update to [ShadowNAND](https://github.com/maorninja/Guide/wiki/ShadowNAND-Update)
