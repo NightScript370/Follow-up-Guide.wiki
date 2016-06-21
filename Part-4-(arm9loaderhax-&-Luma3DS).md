@@ -45,11 +45,7 @@ Screeninit arm9loaderhax payloads turn on the screen before handing control over
 * The latest release of [Luma Updater](https://github.com/Hamcha/lumaupdate/releases)
 * The latest release of [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
 * The latest **Stable** release of [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases/tag/v1.5.2)
-* The latest release of [Uncart for arm9loaderhax](https://github.com/AuroraWright/uncart/releases)
-* *New 3DS:*
-    + Luma3DS NTR [firmware bin](https://mega.nz/#!p0tTDJIQ!aikEtlvB8cjq-aJG9jC6GKx4uvlwN6oI9X2m1OY_ylE) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDM016eHZBQV95anc/view?usp=sharing)) zip file
-* *Old 3DS:*
-    + Luma3DS NTR [firmware bin](https://mega.nz/#!04lmVQxD!7IMsl4ChzKhkEaPXhCvEPmbEq_PpD9i06EzrIjtVSIQ) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDVFhnaVNzMlR4SVk/view?usp=sharing)) zip file
+* The latest release of [Uncart for arm9loaderhax](https://github.com/AuroraWright/uncart/releases) 
 
 #### Instructions
 
@@ -59,22 +55,15 @@ Screeninit arm9loaderhax payloads turn on the screen before handing control over
 3. Copy the `a9lh` folder from `data_input.zip` to the root of your SD Card
 3. Copy and merge the `a9lh` folder from `payload_input.zip` to the root of your SD Card
 4. **Copy your console specific `OTP.bin` (the one you got in Part 4) to the `/a9lh/` folder on the root of your SD card**
-1. Copy and merge the `3ds` folder from the SafeA9LHInstaller zip to the root of your SD card
-2. Copy `SafeA9LHInstaller.dat` from the SafeA9LHInstaller zip to the root of your SD card
+1. Copy `SafeA9LHInstaller.dat` and merge the `3ds` folder from the SafeA9LHInstaller zip to the root of your SD card 
 3. Copy `hblauncher_loader.cia` from the `hblauncher_loader` zip to the root of your SD card
 1. Copy `arm9loaderhax.bin` and the `luma` folder from the Luma3DS zip to the root of your SD card
-7. Copy `HourGlass9.bin` from the HourGlass9 zip to the `/luma/payloads/` folder on your SD card
-5. In the `/luma/payloads` folder, rename `HourGlass9.bin` to `Start_Hour9.bin`
-1. Copy and merge the `3DS` folder from the EmuNAND9 zip to the root of your SD card
-7. Copy `EmuNAND9.bin` from the EmuNAND9 zip to the `/luma/payloads/` folder on your SD card
-5. In the `/luma/payloads` folder, rename `EmuNAND9.bin` to `y_EmuN9.bin`
-7. Copy `arm9loaderhax.bin` from the Uncart zip to the `/luma/payloads/` folder on your SD card
-5. In the `/luma/payloads` folder, rename `arm9loaderhax.bin` to `x_Uncart.bin`
+7. Copy `HourGlass9.bin` from the HourGlass9 zip to the `/luma/payloads/` folder on your SD card and rename `HourGlass9.bin` to `Start_Hour9.bin`  
+7. Copy `EmuNAND9.bin` from the EmuNAND9 zip to the `/luma/payloads/` folder on your SD card and rename `EmuNAND9.bin` to `y_EmuN9.bin` 
+7. Copy `arm9loaderhax.bin` from the Uncart zip to the `/luma/payloads/` folder on your SD card and rename `arm9loaderhax.bin` to `x_Uncart.bin` 
 1. Copy the contents of `slotkey_input.zip` to the root of your SD card
 55. Put ShadowNAND files, other required files, and your `otp.bin` to `SD:\homebrew\a9lh\`
-56. Copy `arm9loaderhax.bin` from the `ShadowNAND_installer.zip` file to the `/luma/payloads/` folder on your SD card
-5. In the `/luma/payloads` folder, rename `arm9loaderhax.bin` to `select_ShadowNAND.bin`
-3. Copy `firmware.bin` from the Luma3DS NTR Firmware zip to the `/luma/` folder on your SD card
+56. Copy `arm9loaderhax.bin` from the `ShadowNAND_installer.zip` file to the `/luma/payloads/` folder on your SD card and rename `arm9loaderhax.bin` to `select_ShadowNAND.bin` 
 2. Copy your `emuNAND_original.bin` backups from Section I to the root of your SD card
 
 ##### Section II - Installing arm9loaderhax
@@ -85,7 +74,7 @@ Screeninit arm9loaderhax payloads turn on the screen before handing control over
 14. "Exploiting arm9" should be nearly instant, if you get stuck restart and try again
 14. Select Full Install
 15. The installer will now install arm9loaderhax on your device (this is very fast)
-16. Hold select on boot to enter the Luma3DS menu. If you get a black screen, [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_sys_a9lh).
+16. Hold select on boot to enter the Luma3DS menu. If you get a black screen, [follow this troubleshooting guide](https://github.com/maorninja/Guide/wiki/Troubleshooting#ts_sys_a9lh).
 
 ##### Section III - Configuring Luma3DS
 
@@ -99,13 +88,6 @@ Screeninit arm9loaderhax payloads turn on the screen before handing control over
  + Toggle "New 3DS CPU" to "CLock+L2(x)" for improved game performance
 2. Press Start to save and reboot
 
-##### Section IV - Installing ShadowNAND
-
-1. Hold L+Select on boot.
-2. Press `SELECT`
-3. Put your SD card in your computer and delete `luma\payloads\Select_ShadowNAND.bin` and the `homebrew\` folder
-4. Put your SD card back into your 3DS
-
 ##### Section V - Copying RedNAND data to SysNAND
 
 11. Reboot, then open HourGlass9 from arm9loaderhax by holding Start on boot
@@ -113,7 +95,7 @@ Screeninit arm9loaderhax payloads turn on the screen before handing control over
 2. Select "NAND Restore"
 3. Confirm and restore from `emuNAND_original.bin`
 
-##### Section VI - Removing RedNAND from your SD
+##### Section IV - Removing RedNAND from your SD
 
 2. Press Select on the main menu to eject your SD card
 4. Delete `emuNAND_original.bin` from the root of your SD card
@@ -126,7 +108,7 @@ Screeninit arm9loaderhax payloads turn on the screen before handing control over
 6. Press Select on the main menu to eject your SD card
 9. Put your SD card in your computer, then copy all your files back into it
 
-#####Section VI - Finalizing setup
+#####Section V - Finalizing setup
 
 1. Reinsert your SD card into your 3DS
 2. From EmuNAND Manager Options, make a backup of SysNAND to sysNAND.bin
@@ -145,7 +127,7 @@ Screeninit arm9loaderhax payloads turn on the screen before handing control over
 
 If everything has gone according to plan, arm9loaderhax will be installed to your device, your RedNAND will have been copied to your SysNAND, you will no longer need RedNAND, you will have a CIA installer, and you'll be able to launch the Homebrew Launcher from an icon on your home menu. Your device will now automatically launch into CFW SysNAND.
 
-You will no longer be able to boot without the SD card in, that is normal. (With ShadowNAND, it will show a message. In the future, you can boot without the SD card)    
+You will no longer be able to boot without the SD card in, that is normal.    
 You will now boot a Custom Firmware based SysNAND by default.    
 You can now hold Select on boot to launch the Luma3DS configuration menu.    
 You can now hold Start on boot to launch HourGlass9, a full featured NAND tool.    
@@ -154,3 +136,5 @@ You can now hold X on boot to launch Uncart, a tool for [converting a physical g
 You can remove any extra files from the root of the SD card that are not in the image.    
 
 ![SD Card](http://i.imgur.com/OxjXC1O.png)
+
+If you want, you can install [ShadowNAND](https://github.com/maorninja/Guide/wiki/ShadowNAND-Update), which is a CFW on your NAND. (You can boot without SD card)
