@@ -62,7 +62,7 @@ Do one of the following exploits:<br><br>
 <li>
 <a href="https://gbatemp.net/threads/397194/">smashbroshax</a> (requires Super Smash Bros. and <strong>only works on New 3DS</strong>) (Not recommended as this needs some extra tools) </li>
 <li>
-<a href="https://github.com/yellows8/oot3dhax">oot3dhax</a> (requires Ocarina of Time 3D and either a powersaves or another 3DS which has the HomeBrew Launcher)<br>
+<a href="https://github.com/yellows8/oot3dhax">oot3dhax</a> (requires Ocarina of Time 3D and either a powersaves or another 3DS which has the HomeBrew Launcher)(Unstable on 11.0)<br>
 </li>
 <li>
 <a href="https://smd.salthax.org/">supermysterychunkhax</a> (requires Pokemon Super Mystery Dungeon and another 3DS which has the HomeBrew Launcher)</li>
