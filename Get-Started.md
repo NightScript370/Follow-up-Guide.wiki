@@ -10,7 +10,7 @@ The Old 3DS and 2DS are extremely similar devices internally. The only major dif
 
 If you need to format a brand new SD card, you can use [this](http://www.ridgecrop.demon.co.uk/index.htm?guiformat.htm) tool set to an Allocation Unit Size of 32K.
 
-The following guide is not mandatory but is recommended to make:
+The following guide is not mandatory but is recommended to do as this will help your progress:
 
 1. On your PC, download chrome (If you haven't)
 2. Go to [this](https://github.com/maorninja/maorninja.github.io/blob/master/age-chrome-master.crx) link
