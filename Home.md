@@ -1,3 +1,5 @@
+<meta name="google-site-verification" content="2Tjtj5PiEVWCUYid7S3YQ_HBxtsnX47pVOAT80tyTmc" />
+
 **Read all of the introductory pages before proceeding.**
 
 **Before beginning the guide, you must know the risks of 3DS hacking: EVERY time you modify your system, there is always the potential for an UNRECOVERABLE brick. They're rare, but still a possibility so make sure you follow ALL directions EXACTLY.**
