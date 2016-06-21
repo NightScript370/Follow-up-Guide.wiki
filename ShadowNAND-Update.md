@@ -1,17 +1,4 @@
-ShadowNAND is a CFW in your NAND. It will be installed like A9LH, and will simply work without SD. It can be used with any **CFW** to boot your device without SD card. The best CFW to use with this is SaltFW. SaltFW and ShadowNAND was created by @RShadowhand. This will, however, make you lose permission to use CakesFW, Gateway and DSTWO +. This will also make you lose permission to chainload payloads on boot. Your options currently for this is:
-
-* Boot without SD card
-* Luma3DS
-* ReiNAND
-* SaltFW
-
-What you don't get to chainload is: 
-
-* HourGlass9
-* uncart
-* EmuNAND9
-
-(they still work thought.) Luma3DS is the harder one of the three but it's worth it.
+ShadowNAND is a CFW in your NAND. It will be installed like A9LH, and will simply work without SD. It can be used with any **CFW** to boot your device and it can be booted without SD card. The best CFW to use with this is SaltFW. SaltFW and ShadowNAND were created by @RShadowhand. Luma3DS is the harder one but it's worth it.
 
 ##What you need
 
@@ -19,6 +6,8 @@ What you don't get to chainload is:
 * The latest version of [ShadowNAND](https://github.com/RShadowhand/ShadowNAND/releases/latest)
 * [Other required files](https://mega.co.nz/#!RwUDVL5T!65gKJHAAVFk3R0jCA7zRFC5q5QTsL5CLoRUoqhET-WI)
 * Luma: [Luma Updater configuration file](https://gist.github.com/maorninja/c610f8b54d4eb589f554cfeb68bcf8a6) 
+* Gateway and DSTWO: https://gist.github.com/maorninja/227caa7f96e1a63f9b710b0e7bb1a53c
+* CakesFW: https://gist.github.com/maorninja/480f3a3d9d617f196b9d566422e7d4f9
 
 ##Instructions
 
@@ -36,4 +25,10 @@ What you don't get to chainload is:
 3. Rename `ShadowNAND_Installer.bin` to `arm9loaderhax.bin` and put it in `SD:\`
 4. Put your SD card into your 3DS and Boot your 3DS
 5. Press Select
-6. Profit
+6. Done
+
+<h5>Section III - Non-Luma Setup</h5>
+
+1. Put BootCTR9 files in /homebrew/ and on root.
+2. Copy specific boot_config.ini onto root and homebrew folder
+3. Done
