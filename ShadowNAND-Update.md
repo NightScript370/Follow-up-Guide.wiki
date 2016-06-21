@@ -1,6 +1,19 @@
-ShadowNAND is a CFW in your NAND. It will be installed like A9LH, and will simply work without SD. It can be used with any **CFW** to boot your device without SD card. The best CFW to use with this is SaltFW. SaltFW and ShadowNAND was created by @RShadowhand. This will, however, make you loose permission to use CakesFW, Gateway and DSTWO +. This will also make you loose permission to chainload payloads on boot. Your options currently for this is boot without SD card, Luma3DS, ReiNAND and SaltFW without HourGlass9, uncart, and EmuNAND9 loading on boot (they still work thought.) Luma3DS is the harder one of the three but it's worth it.
+ShadowNAND is a CFW in your NAND. It will be installed like A9LH, and will simply work without SD. It can be used with any **CFW** to boot your device without SD card. The best CFW to use with this is SaltFW. SaltFW and ShadowNAND was created by @RShadowhand. This will, however, make you lose permission to use CakesFW, Gateway and DSTWO +. This will also make you lose permission to chainload payloads on boot. Your options currently for this is:
 
-##What you Need
+* Boot without SD card
+* Luma3DS
+* ReiNAND
+* SaltFW
+
+What you don't get to chainload is: 
+
+* HourGlass9
+* uncart
+* EmuNAND9
+
+(they still work thought.) Luma3DS is the harder one of the three but it's worth it.
+
+##What you need
 
 * The latest version of [ShadowNAND Installer](https://github.com/RShadowhand/ShadowNAND_Installer/releases/latest)
 * The latest version of [ShadowNAND](https://github.com/RShadowhand/ShadowNAND/releases/latest)
