@@ -13,10 +13,10 @@
 [Part 2 - RedNAND](https://github.com/maorninja/Guide/wiki/Part-2-(RedNAND))    
 [Part 3 - Getting the OTP](https://github.com/maorninja/Guide/wiki/Part-3-(Getting-the-OTP-2.1.0-Downgrade))    
 [Part 4 - arm9loaderhax](https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax))     
-
-[9.2.0 Update](https://github.com/maorninja/Guide/wiki/9.2.0-Update)    
-[9.2.0 Downgrade](https://github.com/maorninja/Guide/wiki/9.2.0-Downgrading)    
+    
+[Going to 9.2](https://github.com/maorninja/Guide/wiki/Going-to-9.2.0)    
 [Region Changing](https://github.com/maorninja/Guide/wiki/Region-Changing)      
 [Hardmod Downgrade](https://github.com/maorninja/Guide/wiki/Hardmod-Downgrade/)      
+[Update ShadowNAND](https://github.com/maorninja/Guide/wiki/ShadowNAND-update/)
   
 [Credits](https://github.com/maorninja/Guide/wiki/Credits)    
