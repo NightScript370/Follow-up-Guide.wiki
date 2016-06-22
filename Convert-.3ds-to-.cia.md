@@ -5,7 +5,6 @@ It can convert Multiple roms at 1 go :)
 
 #####Why a guide if it's so simple?
 Why are there guides for everything?, for example internet for dummies, etc...
-
 So let's start
 
 #####What you need
@@ -28,9 +27,6 @@ Important: LEAVE "3ds_simple_cia" window OPEN, don't close it (the truth, yeah y
 8. Safely remove the sd from your computer and place the sd back in your 3ds and boot into "Decrypt9" by holding L+Select
 9. Go to XORpad Generator Option
 10. Under XORpad Generator Option select NCCH Padgen
-
-As you can see, you need a few keys to work in the latest Decrypt9 (slot0x25KeyX.bin/slot0x18KeyX.bin/slot0x1BKeyX.bin, search the internet, i can't provide you with them)
-
 1. When NCCH Padgen says succeeded! you can press B to go back to the main UI and then shut down your 3DS (Hold <-+START), 
 2. Remove your SD and connect it to your computer.
 3. You see multiple xorpads, depends on how many 3DS roms you placed in the "rom" folder. Select ALL xorpads and move them to your xorpads folder where you placed 3ds_simple_cia.exe.
