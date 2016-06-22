@@ -1,3 +1,9 @@
+Most 3DS CFW applications and software are designed for use with a SysNAND version between 9.0.0 and 9.2.0. If you are below version 9.0.0, you will need to use this guide to update your 3DS without going all the way to the latest version.  
+
+If you already have a EmuNAND setup, this guide deals exclusively with SysNAND and you should follow all instructions from within or applying to SysNAND.
+
+Note that the terms EmuNAND and RedNAND refer to slightly different implementations of [the same concept](http://3dbrew.org/wiki/NAND_Redirection).
+
 1. Go into system setting on your 3DS
 2. On the bottom-right corner on the top screen, there will be a number
 
