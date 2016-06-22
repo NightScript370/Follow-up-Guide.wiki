@@ -4,7 +4,9 @@ This will install [Delebile's Fork](https://github.com/delebile/arm9loaderhax) o
 
 **If you followed an old version of this guide that did not include Updated SysNAND and want to switch to Updated SysNAND + Luma3DS, just do this entire Part, but skip "Section II - Installing arm9loaderhax"**
 
-**If you currently have Updated SysNAND + Cakes and want to switch to Updated SysNAND + Luma3DS, just follow "Preparatory work."**
+**If you currently have Updated SysNAND + Cakes/ReiNAND/SaltFW and want to switch to Updated SysNAND + Luma3DS, just follow "Preparatory work."**
+
+**If you currently have EmuNAND + Gateway/DSTWO+ and want to switch to Updated SysNAND + Luma3DS, follow "Preparatory work," "Copy RedNAND to SysNAND," "Removing RedNAND," and "[Convert .3ds to .cia](https://github.com/maorninja/Guide/wiki/Convert-.3ds-to-.cia)."**
 
 **If you used an old revision of this page (and already have Updated SysNAND + Luma3DS), you may only have the ability to launch Decrypt9, if you would like to switch to the new method, download the latest Luma3DS version and follow "Preparatory work."**
 
