@@ -45,17 +45,15 @@ Following this, we update the RedNAND, but not the SysNAND since we still need a
 <h5>Section II - Backup</h5>
 
 16. Launch the Homebrew Launcher using the entrypoint of your choice (such as menuhax)
-17. Open EmuNAND9 **(This can sometimes take a few tries)**
+17. Open EmuNAND9 **(This can sometimes take a few tries - if you still can't get it to work after quite a few, you can rerun the downgrade to make sure everything worked properly)**
 18. Go to EmuNAND Manager Options, then backup SysNAND to `sysNAND.bin`
 20. Press Select on the main menu to eject your SD card
 21. Put your SD card in your computer, then copy `sysNAND.bin` to a safe location; make backups in multiple locations; this backup will save you from a brick if anything goes wrong in the future **(Your backup should match one of the sizes on [this](https://github.com/Plailect/Guide/wiki/NAND-Size) page; if it does not, you should delete it and make a new one!)**
 22. You can delete `sysNAND.bin` from your SD card after copying it
-23. Reinsert your SD card into your 3DS, then press Start to reboot
+23. Reinsert your SD card into your 3DS and press B
 
 <h5>Section III - RedNAND</h5>
 
-4. Reinsert your SD card into your 3DS, then get into the Homebrew Launcher through the entrypoint of your choice
-5. Open EmuNAND9 **(This can sometimes take a few tries - if you still can't get it to work after quite a few, you can rerun the downgrade to make sure everything worked properly)**
 6. Select the "Complete RedNAND setup" option (If you plan on using Gateway A9LH, Do "Complete EmuNAND setup"
 7. Ignore the `starter.bin` prompt and press A to continue
 8. Confirm and wait for it to finish
