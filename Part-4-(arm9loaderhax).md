@@ -1,8 +1,8 @@
 **You cannot use another console's OTP or you will brick GUARANTEED.**
 
-This guide will provide you with two options for using Custom Firmware on SysNAND via arm9loaderhax, Luma3DS, Gateway, DSTWO and CakesFW.
+This guide will provide you with two options for using Custom Firmware on SysNAND via arm9loaderhax, Luma3DS, Gateway, DSTWO, ReiNAND, SaltFW, Corbernik and CakesFW.
 
-Luma3DS is a more feature rich CFW in addition to being more noob friendly, and is recommended for beginners, while CakesFW is a more complex CFW that is recommended only for advanced users. Otherwise, they perform a similar function and you can use either according to personal preferences.
+Luma3DS, ReiNAND and SaltFW is a more feature rich CFW in addition to being more noob friendly, and is recommended for beginners, while CakesFW and Corbernik is a more complex CFW that is recommended only for advanced users. Otherwise, they perform a similar function and you can use either according to personal preferences.
 
 If you need more information on what CFW to run, see [here](https://gbatemp.net/threads/wip-faq-what-cfw-is-best-for-me.428509/)
 
@@ -15,6 +15,7 @@ Currently, Luma3DS supports Region Free patches, which enable users to install g
 **If you currently have Updated SysNAND and want to switch to a different CFW, each link contains instructions for switching to it from the other.**
 
 Use [this](https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-&-Luma3DS)) link for Luma3DS (recommended for beginners)    
+Use [this](https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-&-ReiNAND)) link for ReiNAND (recommended for beginners)     
 Use [this](https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-&-Cakes)) link for CakesFW (recommended for advanced users)        
 Use [this](https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-and-Gateway)) link for Gateway. (Must Have FlashCart)         
 Use [this](https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-and-DSTWO)) link for DSTWO Plus. (Old 3DS only. Must have Flashcart)
