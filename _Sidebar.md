@@ -1,6 +1,6 @@
 [Home](https://github.com/maorninja/Guide/wiki)    
 [FAQ](https://github.com/maorninja/Guide/wiki/FAQ)    
-[Troubleshooting](https://github.com/maorninja/Guide/wiki/Troubleshooting)    
+[Help](https://github.com/maorninja/Guide/wiki/Troubleshooting)    
 **[Get Started](https://github.com/maorninja/Guide/wiki/Get-Started)**
 
 
@@ -15,6 +15,6 @@
 [Part 4 - A9LH](https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax))     
     
 [Going to 9.2](https://github.com/maorninja/Guide/wiki/Going-to-9.2.0)    
-[Region Changing](https://github.com/maorninja/Guide/wiki/Region-Changing)      
+[Region Change](https://github.com/maorninja/Guide/wiki/Region-Changing)      
 [Hardmod Downgrade](https://github.com/maorninja/Guide/wiki/Hardmod-Downgrade/)      
-[Update ShadowNAND](https://github.com/maorninja/Guide/wiki/ShadowNAND-update/)
+[ShadowNAND](https://github.com/maorninja/Guide/wiki/ShadowNAND-update/)
