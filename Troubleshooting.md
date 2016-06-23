@@ -36,29 +36,34 @@ If you are unable to boot your 3DS, please look for the section relevant to you,
 
 Try doing one of these steps:
 
-1. Format using windows (Will not work on 32/64+ GB SD card)      
-   a. Insert your SD card into your PC and backup your SD card. It will be deleted in the following steps.      
-   b. Enter the folder called "This PC" (On Windows 7 and below, it will be called My Computer).        
-   c. Right click on your SD card and press Format. **Be very careful that you pick the correct drive as this may corrupt your files/Computer.**       
-   d. File system should be FAT32.     
-   e. Click format.     
-   f. Now try doing Step 8 on part 3 (RedNand)     
-   g. If it still doesn't work, try step 3 of this guide (Step #2 is mainly for 64+ GB formatting so if you do Step 2 of this guide, you wasted your time.)     
-2. Format using FAT32 Format (Mainly for 32/64+ GB SD cards)     
-   a. Download http://fat32-format.en.softonic.com/     
-   b. Insert your SD card into your PC and backup your SD card. It will be deleted in the following steps.     
-   c. Select your SD card drive. **Be very careful that you pick the correct drive as this may corrupt your files/Computer.**     
-   d. Click Format.     
-   e. Now try doing Step 8 on part 3 (RedNand)     
-   f. If it still doesn't work, try step 3 of this guide     
-3. Formatting using Gateway.     
-   a. Find the latest version http://www.gateway-3ds.com/downloads/     
-   b. Insert your SD card into your PC and backup your SD card. It will be deleted in the following steps.       
-   c. Find the launcher.dat and extract that to the root of your SD card         
-   d. On your 3DS go to this website: http://www.reboot.ms/3ds/load.html?Launcher.dat       
-   e. Scroll all the way until it says Format Emunand.        
-   f. If it works, continue with step 10 of the tutorial         
-   g. If after this, it still doesn't work, your SD card is corrupted. Try getting a new one.        
+#### Format using windows (Will not work on 32/64+ GB SD card) 
+     
+1. Insert your SD card into your PC and backup your SD card. It will be deleted in the following steps.      
+2. Enter the folder called "This PC" (On Windows 7 and below, it will be called My Computer).        
+3. Right click on your SD card and press Format. **Be very careful that you pick the correct drive as this may corrupt your files/Computer.**       
+4. File system should be FAT32.     
+5. Click format.     
+6. Now try doing Step 8 on part 2 (RedNand)     
+7. If it still doesn't work, try step 3 of this guide (Step #2 is mainly for 64+ GB formatting)     
+
+#### Format using FAT32 Format (Mainly for 32/64+ GB SD cards)     
+
+1. Download http://fat32-format.en.softonic.com/     
+2. Insert your SD card into your PC and backup your SD card. It will be deleted in the following steps.     
+3. Select your **SD card** drive. **(Be very careful that you pick the correct drive as this may corrupt your files/Computer.)**     
+4. Click Format.     
+5. Now try doing Step 8 on part 2 (RedNand)     
+6. If it still doesn't work, try step 3 of this guide     
+
+#### Formatting using Gateway.     
+1. Find the latest version http://www.gateway-3ds.com/downloads/     
+2. Insert your SD card into your PC and backup your SD card. It will be deleted in the following steps.       
+3. Find the launcher.dat and extract that to the root of your SD card         
+4. On your 3DS go to this website: http://www.reboot.ms/3ds/load.html?Launcher.dat       
+5. Scroll all the way until it says Format Emunand.        
+6. If it works, continue with step 10 of the tutorial         
+
+If after this, it still doesn't work, your SD card is corrupted. Try getting a new one.        
 
 ## <a name="ts_bs_rednand" />Black screen on RedNAND boot
 
@@ -86,7 +91,7 @@ Do the steps for the error you are getting.
 11. Select "EmuNAND FIRM1 Inject" from `firm.bin`
 12. Press B until you see the main menu
 13. Perform "One Click Setup"
-14. If this still fails, restore SysNAND from `SysNAND_original.bin`, restore RedNAND from `emuNAND_formatted.bin` and retry from Part 4 - Section II - Step 9.
+14. If this still fails, restore SysNAND from `SysNAND_original.bin`, restore RedNAND from `emuNAND_formatted.bin` and retry from Part 3 - Section II - Step 9.
 
 ####"Validation Stage 1: FAILED" and "Validation Stage 2: FAILED"  
 
@@ -103,9 +108,9 @@ Do the steps for the error you are getting.
 
 The latest release of OTPHelper rarely shows false positives, but if you want to you can check manually just to be sure. To do this, copy the folder of the `.tmd` files to your SD card (Y button copies and pastes) and manually compare to see if at least one of the `.tmd` files in each folder match a Sha256Sum to [this list](https://gist.github.com/Plailect/a6789c6a87a2eee575da).
 
-If, in each folder, **at least one** of the `.tmd` files matches a hash on the list, this was a a false positive and you can use the following steps. **If it is a New 3DS you should unbrick EmuNAND first.** Go to "NAND Backup & Restore" -> "Clone RedNAND to SysNAND" then use "NAND Validation Options" -> "Validate SysNAND Downgrade" and confirm your SysNAND only has the same error as EmuNAND. **If you get a NEW error after cloning RedNAND to SysNAND, restore SysNAND from `SysNAND_original.bin`, restore RedNAND from `emuNAND_formatted.bin` and retry from Part 4 - Section II - Step 9.** If you do not get a NEW error, continue with the guide, ignoring the error.
+If, in each folder, **at least one** of the `.tmd` files matches a hash on the list, this was a a false positive and you can use the following steps. **If it is a New 3DS you should unbrick EmuNAND first.** Go to "NAND Backup & Restore" -> "Clone RedNAND to SysNAND" then use "NAND Validation Options" -> "Validate SysNAND Downgrade" and confirm your SysNAND only has the same error as EmuNAND. **If you get a NEW error after cloning RedNAND to SysNAND, restore SysNAND from `SysNAND_original.bin`, restore RedNAND from `emuNAND_formatted.bin` and retry from Part 3 - Section II - Step 9.** If you do not get a NEW error, continue with the guide, ignoring the error.
 
-If, in any folder, **none** of the `.tmd` files match, then this was a legitimate downgrade error and you have been saved from a brick; you should restore RedNAND from `emuNAND_formatted.bin` and retry from Part 4 - Section II - Step 9
+If, in any folder, **none** of the `.tmd` files match, then this was a legitimate downgrade error and you have been saved from a brick; you should restore RedNAND from `emuNAND_formatted.bin` and retry from Part 3 - Section II - Step 9
 
 Check all of the titles that mismatch with this same method.
 
@@ -151,17 +156,15 @@ I screwed up in an old version of the guide and had users backup before updating
    1. Power off your 3DS by holding down the power button.
    2. Take out the SD card.
    3. Power on the 3DS.
-   4. When the home menu appears, reinsert your SD card.     
-   5. *9.2.0 downgrade only* Uninstall menuhax by changing the theme and changing it back     
-   6. *9.2.0 downgrade only* Reinstall menuhax (Follow Part 1)      
-2. If you have a hardmod and a NAND backup, flash the backup back to SysNAND. (Not for 9.2.0 downgrade)
+   4. When the home menu appears, reinsert your SD card.         
+2. If you have a hardmod and a NAND backup, flash the backup back to SysNAND. 
 3. Try booting into recovery mode and updating your system.    
    *This probably will not work for an Old 3DS downgraded to 2.1.0*    
    **This will BRICK a New 3DS downgraded to 2.1.0.**
    1. Power off your 3DS by holding down the power button.
    2. Hold L+R+A+Up.
-   3. Power on the 3DS.
-   4. If you enter safe mode, update your 3DS *only if you have an entrypoint for the latest FW version (Cubic Ninja, LOZ:OOT, Smash, Pokemon: Super mystery dungeon) and it is possible to downgrade from it* and attempt the downgrade again.
+   3. Power on the 3DS while still holding the button combo.
+   4. If you enter safe mode, update your 3DS *only if you have an entrypoint for the latest FW version and it is possible to downgrade from it* and attempt the downgrade again. In this case, you'll need a hardmod.
 
 4. Your 3DS may be bricked. For real time support, contact Plailect or any other channel operator at [#3dshacks on Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4).
 
