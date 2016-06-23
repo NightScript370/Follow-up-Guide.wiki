@@ -9,10 +9,10 @@
 [Device Info](https://github.com/maorninja/Guide/wiki/Device-Info)    
 
 
-[Part 1 - Homebrew](https://github.com/maorninja/Guide/wiki/Part-1-(Homebrew))        
+[Part 1 - HBL](https://github.com/maorninja/Guide/wiki/Part-1-(Homebrew))        
 [Part 2 - RedNAND](https://github.com/maorninja/Guide/wiki/Part-2-(RedNAND))    
-[Part 3 - Getting the OTP](https://github.com/maorninja/Guide/wiki/Part-3-(Getting-the-OTP-2.1.0-Downgrade))    
-[Part 4 - arm9loaderhax](https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax))     
+[Part 3 - Getting OTP](https://github.com/maorninja/Guide/wiki/Part-3-(Getting-the-OTP-2.1.0-Downgrade))    
+[Part 4 - A9LH](https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax))     
     
 [Going to 9.2](https://github.com/maorninja/Guide/wiki/Going-to-9.2.0)    
 [Region Changing](https://github.com/maorninja/Guide/wiki/Region-Changing)      
