@@ -35,11 +35,9 @@ Following this, we update the RedNAND, but not the SysNAND since we still need a
 
 <h5>Section I - Preperation</h5>
 
-1. Copy both `slot0x11key96.bin` and `slot0x25keyX.bin` to the root of your SD card
 2. Copy the `Luma3DS.dat` file, the `3ds` folder, and the `luma` folder from the Luma3DS zip to the root of your SD card
 3. Copy and merge the `3ds` folder from the EmuNAND9 zip to the root of your SD card
 4. Copy the `TinyFormat` folder from the TinyFormat zip to the `/3ds/` folder on your SD card
-5. Copy the `3ds` folder and the `FBI.cia` file from the FBI zip to the root your SD card
 3. **Backup every file on your SD card to a folder on your computer, all files will be deleted in the next step**
 
 <h5>Section II - Backup</h5>
@@ -54,7 +52,7 @@ Following this, we update the RedNAND, but not the SysNAND since we still need a
 
 <h5>Section III - RedNAND</h5>
 
-6. Select the "Complete RedNAND setup" option (If you plan on using Gateway A9LH, Do "Complete EmuNAND setup"
+6. Select the "Complete RedNAND setup" option (If you plan on using Gateway A9LH, Do "Complete EmuNAND setup")
 7. Ignore the `starter.bin` prompt and press A to continue
 8. Confirm and wait for it to finish
 (If this fails or gives you an error do NOT continue; you should follow the troubleshooting guide)
