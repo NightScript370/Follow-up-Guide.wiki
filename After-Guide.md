@@ -25,3 +25,7 @@ FBA CPS-2 (RetroArch Capcom Play System 2 Emulator) - New 3DS
 FBA Neo Geo (RetroArch Neo Geo Emulator) - New 3DS               
 Genesis Plus GX (RetroArch Sega Genesis-Master System and Game Gear Emulator) - New 3DS               
 Picodrive (RetroArch Sega Genesis-Master System Emulator) - Old 3DS               
+
+####Get ShadowNAND
+
+So ShadowNAND is basically a CFW in your NAND. Meaning that if you forgot your SD card, you can still boot your console.  It even has an additional Stage2, meaning that if you mess around and screw up your stage 2, you can hold down on the D-pad and you can still boot. Currently, dok3 tools wont work but once it'll work, I'll update this guide. To install ShadowNAND, click [this](https://github.com/maorninja/Guide/wiki/ShadowNAND-update) link
