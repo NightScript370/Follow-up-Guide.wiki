@@ -18,5 +18,3 @@
 [Region Changing](https://github.com/maorninja/Guide/wiki/Region-Changing)      
 [Hardmod Downgrade](https://github.com/maorninja/Guide/wiki/Hardmod-Downgrade/)      
 [Update ShadowNAND](https://github.com/maorninja/Guide/wiki/ShadowNAND-update/)
-  
-[Credits](https://github.com/maorninja/Guide/wiki/Credits)    
