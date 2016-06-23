@@ -15,7 +15,7 @@ The Homebrew Launcher has many different entrypoints, or methods of launching. T
 6. Launch the browser, then open the browser settings as fast as possible
 7. Scroll to the bottom and Initialize Savedata (it also may be called Clear All Save Data) as fast as possible
 8. Scan this QR code:     
-![QR Code] (https://camo2.githubusercontent.com/da5d9c0980ff208ed585f74907be962c2681e593/68747470733a2f2f796c73382e6d746865616c6c2e636f6d2f33647362726f777365726861785f6175746f5f7172636f64652e706e67)     
+<img src="https://camo.githubusercontent.com/da5d9c0980ff208ed585f74907be962c2681e593/68747470733a2f2f796c73382e6d746865616c6c2e636f6d2f33647362726f777365726861785f6175746f5f7172636f64652e706e67" alt="browserhax_auto" data-canonical-src="https://yls8.mtheall.com/3dsbrowserhax_auto_qrcode.png">
 9. Your console should load the homebrew menu
 10. Open the menuhax_manager application
 11. Press A to install, it may show some errors but that's fine as long as it shows "Success" towards the end
