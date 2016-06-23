@@ -64,6 +64,9 @@ Upon booting 2.1.0, we use a browser-based arm9 kernel exploit ("2xrsa" by Bilis
 12. Reboot into SysNAND
 3. **Make sure your WiFi is on (it has not been disabled from the SysNAND home menu settings), you can only toggle it by pulling the battery which resets it to be on**
 2. Get into the Homebrew Launcher on SysNAND through the entrypoint of your choice
+
+<h5>Section II - FBI injection</h5>
+
 11. Open Decrypt9 **(This can sometimes take a few tries)**, then go to "EmuNAND Options", then select the "Health & Safety Dump" option to dump Health & Safety to `hs.app` **(you can use Up and Down / Left and Right to change the name)**
 12. Press Select to eject your SD card, then put it in your computer
 13. Extract Universal Inject Generater, then copy both `hs.app` from your SD card and `FBI.cia` from the FBI zip to the `input` folder
@@ -71,29 +74,34 @@ Upon booting 2.1.0, we use a browser-based arm9 kernel exploit ("2xrsa" by Bilis
 15. Copy `FBI_inject_with_banner.app` to the root of your SD card and reinsert your SD card into your 3DS
 16. Press B on Decrypt9, then go to "EmuNAND Options" and select the "Health & Safety Inject" option
 17. Press down once to select `FBI_inject_with_banner.app`, then press A to inject
-18. Go to the main menu, then press Start to reboot
-19. Get into the Homebrew Launcher on SysNAND through the entrypoint of your choice
-20. Open OTPHelper
+18. Go to the main menu, then press `B`
+
+<h5>Section III - NAND Backups</h5>
+
 21. Go to "NAND Backup & Restore"
 19. Backup EmuNAND to `emuNAND_original.bin` **(you can use Up and Down / Left and Right to change the name)**
 19. Go to the SysNAND options menu on the main menu
 29. Backup SysNAND to `sysNAND_original.bin`
 7. Press Select on the main menu to eject your SD card
-8. Put your SD card in your computer, then copy over `sysNAND_original.bin` and `emuNAND_original.bin` to a safe folder on your computer, you will need them later **(Your backups should match one of the sizes on [this](https://github.com/Plailect/Guide/wiki/NAND-Size) page; if they do not, you should delete them and make new ones!)**
+8. Put your SD card in your computer, then copy over `sysNAND_original.bin` and `emuNAND_original.bin` to a safe folder on your computer, you will need them later **(Your backups should match one of the sizes on [this](https://github.com/maorninja/Guide/wiki/NAND-Size) page; if they do not, you should delete them and make new ones!)**
 9. Delete `emuNAND_original.bin` and `sysNAND_original.bin` from your SD card
-18. Reinsert your SD card into your 3DS, press Start and right at the same time to reboot, then boot your 3DS into RedNAND using any CFW (if you followed Part 3 of this guide, you can do this by launching Luma3DS from the HomeBrew Launcher)
+18. Reinsert your SD card into your 3DS, press Start to Reboot
+
+<h5>Section IV - RedNAND preperations</h5>
+
+1. Boot your 3DS into RedNAND using any CFW (if you followed Part 3 of this guide, you can do this by launching Luma3DS from the HomeBrew Launcher)
 19. Launch the Health and Safety Application (which is now FBI) on RedNAND
 20. Navigate to `TinyFormat.cia` and press A to install
 21. Press home to exit FBI, then launch TinyFormat using the home menu icon
 7. Press Y to format **RedNAND**
 8. Reboot back into RedNAND and complete initial setup *without* signing into your Nintendo Network ID
-9. **Repeat steps 29 through 34, this is not optional (in other words, you must TinyFormat your RedNAND twice - if you do not, your device may brick when you downgrade)**
+9. **Repeat steps 1 through 6, this is not optional (in other words, you must TinyFormat your RedNAND twice - if you do not, your device may brick when you downgrade)**
 10. Remove any TWL modifications done to the device or PlaiSysUpdater will throw an error      
 (if you have no idea what this is, don't worry about it; most users will not need to do this)
 19. Launch the Health and Safety Application (which is now FBI)
 20. Navigate to `PlaiSysUpdater.cia` and press A to install
 
-##### Section II - Downgrading
+##### Section II - Downgrading Preperations
 26. Reboot into SysNAND, then get into the Homebrew Launcher through the entrypoint of your choice
 27. Open OTPHelper, then go to "NAND Backup and Restore", then select the "EmuNAND Backup" option
 28. Backup your RedNAND to `emuNAND_formatted.bin`
@@ -101,7 +109,11 @@ Upon booting 2.1.0, we use a browser-based arm9 kernel exploit ("2xrsa" by Bilis
 23. Put your SD card in your computer, then copy over `emuNAND_formatted.bin` to a safe folder on your computer
 24. Delete any existing `updates` folder from your SD card root that may be left over from a previous downgrade or update
 25. Copy the `updates` folder from the 2.1.0 firmware zip to the root of your SD card
-27. Reinsert your SD card into your 3DS, press Start and right at the same time to reboot, then boot your 3DS into RedNAND using any CFW
+27. Reinsert your SD card into your 3DS, press Start to reboot
+
+<h5>Section VI - Downgrading</h5>
+
+1. Boot your 3DS into RedNAND using any CFW
 28. Open PlaiSysUpdater **on RedNAND**
 29. Press X to downgrade RedNAND to 2.1.0
 30. If you encounter an error at any point during the downgrade, restore your RedNAND backup from `emuNAND_formatted.bin` using OTPHelper through the Homebrew Menu on SysNAND. Afterwards, you can retry the downgrade on RedNAND, restoring from backup whenever it fails until it goes through successfully. *This downgrade process can take many many tries in some situations, just keep trying until it works*     
@@ -114,7 +126,11 @@ Upon booting 2.1.0, we use a browser-based arm9 kernel exploit ("2xrsa" by Bilis
 36. Reboot
 37. If you get a black screen, boot with the SD card remove then reinsert when you see the home menu. If this fails, [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_sys_down)
 
-##### Section III - Getting the OTP
+##### Section VII - Getting the OTP
+
+**There have been multiple reports of bricks caused by leaving a 2.1.0 New 3DS in sleep mode for long periods of time. Because of this, you should avoid leaving the device in sleep mode and could complete the rest of this part without delay (this strictly applies to devices left in sleep mode for long periods of time, not devices that are being used).**
+
+As of right now, Plailect's guide and Gateway "Fastboot" both make the installation of A9LH at 2.1.0-4U for the process of the A9LH install to be faster. However, I'll still be using the old method due to CFW only working on 4.x-9.x to ensure full stability on the install process. But that doesn't mean the guide is out-of-date. I'll still be making users use the latest version of the guide. However, this just isn't worth it.
 
 *(On 2DS at 2.1.0, the screen being stretched is normal)*
 
@@ -127,10 +143,9 @@ Upon booting 2.1.0, we use a browser-based arm9 kernel exploit ("2xrsa" by Bilis
 10. Ensure that `otp.bin` is 256 bytes
 11. Backup `otp.bin` to multiple locations (such as online file storage)
 
-##### Section IV - Restoring the System
-2. Copy your `sysNAND_original.bin` backup from Section I to the root of your SD card
+##### Section VIII - Restoring the System
+1. Copy your `sysNAND_original.bin` backup from Section I to the root of your SD card
 2. Reinsert your SD card into your 3DS then press B to return to the main menu
 3. Go to "NAND Backup & Restore"
 4. Restore SysNAND from `sysNAND_original.bin`
-5. Cross your fingers
-6. Reboot!
+5. Reboot!
