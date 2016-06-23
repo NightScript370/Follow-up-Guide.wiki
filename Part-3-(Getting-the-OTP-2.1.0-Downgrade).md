@@ -101,7 +101,7 @@ Upon booting 2.1.0, we use a browser-based arm9 kernel exploit ("2xrsa" by Bilis
 19. Launch the Health and Safety Application (which is now FBI)
 20. Navigate to `PlaiSysUpdater.cia` and press A to install
 
-##### Section II - Downgrading Preperations
+##### Section V - Downgrading Preperations
 26. Reboot into SysNAND, then get into the Homebrew Launcher through the entrypoint of your choice
 27. Open OTPHelper, then go to "NAND Backup and Restore", then select the "EmuNAND Backup" option
 28. Backup your RedNAND to `emuNAND_formatted.bin`
