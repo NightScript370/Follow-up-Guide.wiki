@@ -43,11 +43,11 @@ Do one of the following exploits:<br><br>
 </tr>
 <tr>
 <td>9.9 to 10.1 O3DS</td>
-<td><a href="https://github.com/maorninja/Guide/wiki/Part-1-Homebrew-(9.9-to-10.1)">Browser</a> or <a href="https://github.com/maorninja/Guide/wiki/Part-1-(Homebrew)-(9.9-to-10.5)">QR code</a></td>
+<td><a href="https://github.com/maorninja/Guide/wiki/Part-1-Homebrew-(9.9-to-10.1)">Browser</a> or <a href="https://github.com/maorninja/Guide/wiki/Part-1-Homebrew-(9.9-to-10.5)">QR code</a></td>
 </tr>
 <tr>
 <td>10.2 to 10.5 O3DS<br>and<br>9.9 to 10.5 N3DS</td>
-<td><a href="https://github.com/maorninja/Guide/wiki/Part-1-Homebrew-(10.2-to-10.5)">Browser</a> or <a href="https://github.com/maorninja/Guide/wiki/Part-1-(Homebrew)-(9.9-to-10.5)">QR code</a></td>
+<td><a href="https://github.com/maorninja/Guide/wiki/Part-1-Homebrew-(10.2-to-10.5)">Browser</a> or <a href="https://github.com/maorninja/Guide/wiki/Part-1-Homebrew-(9.9-to-10.5)">QR code</a></td>
 </tr>
 <tr>
 <td>
