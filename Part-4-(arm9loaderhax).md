@@ -16,7 +16,9 @@ Currently, Luma3DS supports Region Free patches, which enable users to install g
 
 Use [this](https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-&-Luma3DS)) link for Luma3DS (recommended for beginners)    
 Use [this](https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-&-ReiNAND)) link for ReiNAND (recommended for beginners)     
+Use [this](https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-&-SaltFW)) link for SaltFW (recommended for beginners)(Link doesn't work yet)        
 Use [this](https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-&-Cakes)) link for CakesFW (recommended for advanced users)        
+Use [this](https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-&-Cobernik)) link for Cobernik (recommended for advanced users)(Link doesn't work yet)        
 Use [this](https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-and-Gateway)) link for Gateway. (Must Have FlashCart)         
 Use [this](https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-and-DSTWO)) link for DSTWO Plus. (Old 3DS only. Must have Flashcart)
 
