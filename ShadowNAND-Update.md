@@ -1,4 +1,6 @@
-ShadowNAND is a CFW in your NAND. It will be installed like A9LH, and will simply work without SD. It can be used with any **CFW** to boot your device and it can be booted without SD card. The best CFW to use with this is SaltFW. SaltFW and ShadowNAND were created by @RShadowhand. Luma3DS is the harder one but it's worth it.
+ShadowNAND is a CFW in your NAND. It will be installed like A9LH, and will simply work without SD. It can be used with any **CFW** to boot your device and it can be booted without SD card. The best CFW to use with this is SaltFW. SaltFW and ShadowNAND were created by @RShadowhand. Luma3DS is the harder one but it's worth it. 
+
+Currently, not being able to launch dok3 tools  on ShadowNAND is normal. (This includes Hourglass9, Decrypt9WIP and EmuNAND9.) Once he'll fix it, I'll add an update to the guide.
 
 ##What you need
 
