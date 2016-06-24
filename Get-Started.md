@@ -16,7 +16,7 @@ The following guide is not mandatory but is recommended to do as this will help 
 2. Go to [this](https://github.com/maorninja/maorninja.github.io/blob/master/age-chrome-master.crx) link
 3. Right click "Raw" and press "Save Link As"
 4. Open the directory in which the files were downloaded
-5. Go to [this](chrome://extensions/) link
+5. Go to this link: chrome://extensions/
 6. Drag the downloaded file onto the website
 
 *The following applies to all devices:*
