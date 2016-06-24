@@ -15,9 +15,9 @@ Currently, Luma3DS supports Region Free patches, which enable users to install g
 **If you currently have Updated SysNAND and want to switch to a different CFW, each link contains instructions for switching to it from the other.**
 
 <table><tr><th>Categories</th><th>List of CFW that will work with it</th></tr>
-<tr><td rowspan="3">Beginner</td><td><a href="https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-&-Luma3DS)">Luma3DS</a> </td></tr>
-<tr><td><a href="https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-&-ReiNAND)">ReiNAND</a> (Recommended on New 3DS)</td></tr>
+<tr><td rowspan="2">Beginner</td><td><a href="https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-&-Luma3DS)">Luma3DS</a> </td></tr>
 <tr><td><a href="https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-&-SaltFW)">SaltFW</a></td></tr>
+<tr><td>Intermediate</td><td><a href="https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-&-ReiNAND)">ReiNAND</a> (Recommended on New 3DS)</td></tr>
 <tr><td rowspan="2">Flashcart</td><td><a href="https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-and-Gateway)">Gateway</a> </td></tr>
 <tr><td><a href="https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-and-DSTWO)">DSTWO Plus</a> (Old 3DS users only)</td></tr>
 <tr><td rowspan="2">Advanced</td><td><a href="https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-&-Cakes)">Cakes</a> </td></tr>
