@@ -14,12 +14,13 @@ Currently, Luma3DS supports Region Free patches, which enable users to install g
 
 **If you currently have Updated SysNAND and want to switch to a different CFW, each link contains instructions for switching to it from the other.**
 
-Use [this](https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-&-Luma3DS)) link for Luma3DS (recommended for beginners)    
-Use [this](https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-&-ReiNAND)) link for ReiNAND (recommended for beginners)     
-Use [this](https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-&-SaltFW)) link for SaltFW (recommended for beginners)(Link doesn't work yet)        
-Use [this](https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-&-Cakes)) link for CakesFW (recommended for advanced users)        
-Use [this](https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-&-Cobernik)) link for Cobernik (recommended for advanced users)(Link doesn't work yet)        
-Use [this](https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-and-Gateway)) link for Gateway. (Must Have FlashCart)         
-Use [this](https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-and-DSTWO)) link for DSTWO Plus. (Old 3DS only. Must have Flashcart)
+<table><tr><th>Categories</th><th>List of CFW that will work with it</th></tr>
+<tr><td rowspan="3">Beginner</td><td><a href="https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-&-Luma3DS)">Luma3DS</a> </td></tr>
+<tr><td><a href="https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-&-ReiNAND)">ReiNAND</a> (Recommended on New 3DS)</td></tr>
+<tr><td><a href="https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-&-SaltFW)">SaltFW</a> (Link doesn't work yet)</td></tr>
+<tr><td rowspan="2">Flashcart</td><td><a href="https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-and-Gateway)">Gateway</a> </td></tr>
+<tr><td><a href="https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-&-DSTWO)">DSTWO Plus</a> (Old 3DS users only)</td></tr>
+<tr><td rowspan="2">Advanced</td><td><a href="https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-and-Cakes)">Cakes</a> </td></tr>
+<tr><td><a href="https://github.com/maorninja/Guide/wiki/Part-4-(arm9loaderhax-&-cobernik)">Cobernik</a> (Link doesn't work yet)</td></tr></table>
 
 Be advised that AuReiNand has officially changed its name to Luma3DS.
