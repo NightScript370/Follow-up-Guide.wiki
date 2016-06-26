@@ -68,16 +68,6 @@ Screeninit arm9loaderhax payloads turn on the screen before handing control over
 56. Copy `arm9loaderhax.bin` from the `ShadowNAND_installer.zip` file to the `/luma/payloads/` folder on your SD card and rename `arm9loaderhax.bin` to `select_ShadowNAND.bin` 
 2. Copy your `emuNAND_original.bin` backups from Section I to the root of your SD card
 
-##### Section II - Installing arm9loaderhax
-
-12. Reinsert your SD card into your 3DS
-14. Get into the Homebrew Launcher on SysNAND through the entrypoint of your choice
-13. Launch SafeA9LHInstaller
-14. "Exploiting arm9" should be nearly instant, if you get stuck restart and try again
-14. Select Full Install
-15. The installer will now install arm9loaderhax on your device (this is very fast)
-16. Hold select on boot to enter the Luma3DS menu. If you get a black screen, [follow this troubleshooting guide](https://github.com/maorninja/Guide/wiki/Troubleshooting#ts_sys_a9lh).
-
 ##### Section III - Configuring Luma3DS
 
 1. Use the A button and the D-Pad to turn on the following:    
@@ -89,26 +79,6 @@ Screeninit arm9loaderhax payloads turn on the screen before handing control over
 2. If you are using a New 3DS, you should *also* enable the following:
  + Toggle "New 3DS CPU" to "CLock+L2(x)" for improved game performance
 2. Press Start to save and reboot
-
-##### Section V - Copying RedNAND data to SysNAND
-
-11. Reboot, then open HourGlass9 from arm9loaderhax by holding Start on boot
-1. Go to "SysNAND Backup/Restore..."
-2. Select "NAND Restore"
-3. Confirm and restore from `emuNAND_original.bin`
-
-##### Section IV - Removing RedNAND from your SD
-
-2. Press Select on the main menu to eject your SD card
-4. Delete `emuNAND_original.bin` from the root of your SD card
-3. **Backup every file on your SD card to a folder on your computer, all files will be deleted in the next step**    
-(if you followed Part 3 of this guide, you can delete the SD card backup from that - this will replace it)
-0. Reinsert your SD card into your 3DS.
-2. Hold Y on boot to launch EmuNAND9
-4. Go to "SD Format Options", then "Format SD..."
-5. Select the "Format SD Without EmuNAND" option
-6. Press Select on the main menu to eject your SD card
-9. Put your SD card in your computer, then copy all your files back into it
 
 #####Section V - Finalizing setup
 
