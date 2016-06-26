@@ -48,16 +48,6 @@ We will also setup the ability to launch HourGlass9 from arm9loaderhax, giving u
 3. Copy over `launcher.dat` from the Gateway 3DS zip to the root of your SD card
 4. Copy over the `arm9loaderhax.bin` file to the `a9lh` folder on your SD card
 
-##### Section II - Installing arm9loaderhax
-
-12. Reinsert your SD card into your 3DS
-14. Get into the Homebrew Launcher on SysNAND through the entrypoint of your choice
-13. Launch SafeA9LHInstaller
-14. "Exploiting arm9" should be nearly instant, if you get stuck restart and try again
-14. Select Full Install
-15. The installer will now install arm9loaderhax on your device (this is very fast)
-16. Hold L on boot to enter the Gateway menu. If you get a black screen, [follow this troubleshooting guide](https://github.com/maorninja/Guide/wiki/Troubleshooting#ts_sys_a9lh).
-
 ##### Section V - Restore EmuNAND
 
 11. Shutdown holding Down+B, then open HourGlass9 from arm9loaderhax by holding Start on boot
