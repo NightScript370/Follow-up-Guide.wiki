@@ -33,42 +33,11 @@ We will also setup the ability to launch Hourglass9 from arm9loaderhax, giving u
 2. Copy `EmuNAND9.bin` from the EmuNAND9 zip to the `/a9lh/` folder on your SD card
 2. Copy your `emuNAND_original.bin` backups from Section I to the root of your SD card
 
-##### Section II - Installing arm9loaderhax
-
-12. Reinsert your SD card into your 3DS
-13. Get into the Homebrew Launcher on SysNAND through the entrypoint of your choice
-13. Launch SafeA9LHInstaller
-14. "Exploiting arm9" should be nearly instant, if you get stuck restart and try again
-14. Select Full Install
-15. The installer will now install arm9loaderhax on your device (this is very fast)
-16. Your 3DS should reboot into the CakesFW menu. If you get a black screen, [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_sys_a9lh).
-
-##### Section IV - Copying RedNAND data to SysNAND
-
-11. Reboot, then open Hourglass9 from arm9loaderhax by holding Start on boot
-1. Go to "SysNAND Options"
-1. Go to "SysNAND Backup/Restore..."
-2. Select "NAND Restore"
-3. Confirm and restore from `emuNAND_original.bin`
-
-##### Section V - Removing RedNAND from your SD
-
-2. Press Select on the main menu to eject your SD card
-4. Delete `emuNAND_original.bin` from the root of your SD card
-3. **Backup every file on your SD card to a folder on your computer, all files will be deleted in the next step**    
-(if you followed Part 3 of this guide, you can delete the SD card backup from that - this will replace it)
-0. Reinsert your SD card into your 3DS.
-2. Hold Y on boot to launch EmuNAND9
-4. Go to "SD Format Options", then "Format SD..."
-5. Select the "Format SD Without EmuNAND" option
-6. Press Select on the main menu to eject your SD card
-9. Put your SD card in your computer, then copy all your files back into it
-
-##### Section VI - Finalising setup
+##### Section II - Finalising setup
 
 15. From EmuNAND Manager Options, make a backup of SysNAND to `sysNAND.bin`
 14. Press Select on the main menu to eject your SD card, then put it in your computer
-17. Rename `sysNAND.bin` to `sysNAND-A9LHAX.bin` and copy it to a safe location on your computer; this is a SysNAND backup containing arm9loaderhax **(Your backup should match one of the sizes on [this](https://github.com/maorninja/Guide/wiki/NAND-Size) page; if it does not,  you should delete it and make a new one!)**
+17. Rename `sysNAND.bin` to `sysNAND-A9LHAX.bin` and copy it to a safe location on your computer; this is a SysNAND backup containing arm9loaderhax 
 15. Delete `sysNAND-A9LHAX.bin` from your SD card
 7. Reinsert your SD card into your 3DS then press Start to reboot
 6. Update your CFW SysNAND to the latest version using system settings
