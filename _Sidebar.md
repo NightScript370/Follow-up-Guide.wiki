@@ -5,5 +5,6 @@
 
 [Part 1 - Changing CFW](https://github.com/maorninja/Guide/wiki/Part-1-(Changing-CFW))     
 [Part 2 - ShadowNAND](https://github.com/maorninja/Guide/wiki/ShadowNAND-update/)              
-[Part 3 - Dev Firmware](https://github.com/maorninja/Guide/wiki/dev-update/)
-[Part 4 - Home Menu Edit](https://github.com/maorninja/Guide/wiki/Home-edit/)
+[Part 3 - Dev Firmware](https://github.com/maorninja/Guide/wiki/dev-update/)              
+[Part 4 - Home Menu Edit](https://github.com/maorninja/Guide/wiki/Home-edit/)                 
+[Part 5 - Region Change](https://github.com/maorninja/Guide/wiki/region-change/)                 
