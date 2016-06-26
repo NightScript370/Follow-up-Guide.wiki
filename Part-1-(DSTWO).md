@@ -61,27 +61,21 @@ We will also setup the ability to launch HourGlass9 from arm9loaderhax, giving u
 `0004003000008202` for JPN consoles.      
 2. Open the hex editor and go to offset 0x2F9C. Change 2 bytes to FF FF (to change version number to 65535). This way you can avoid Home Menu updates. Alternatively, you can change the bytes to 60 00, 64 00 or 6C 00 for EUR, USA and JPN menus respectively to safely update EmuNAND in the future without the fear to screw it up. Save the modifications.
 3. Copy the edited home menu to the root of your SD card.
+**Backup every file from SD card into PC. All files will be deleted in the next step**
 
-##### Section III - Installing arm9loaderhax
+#####Section III - Making an EmuNAND
 
-12. Reinsert your SD card into your 3DS
-14. Get into the Homebrew Launcher on SysNAND through the entrypoint of your choice
-13. Launch SafeA9LHInstaller
-14. "Exploiting arm9" should be nearly instant, if you get stuck restart and try again
-14. Select Full Install
-15. The installer will now install arm9loaderhax on your device (this is very fast)
-16. Hold L on boot to enter the Gateway menu. If you get a black screen, [follow this troubleshooting guide](https://github.com/maorninja/Guide/wiki/Troubleshooting#ts_sys_a9lh).
-
-##### Section IV - Restore RedNAND
-
-11. Shutdown holding Down+B, then open HourGlass9 from arm9loaderhax by holding Start on boot
-1. Go to "EmuNAND Backup/Restore..."
-2. Select "NAND Restore"
-3. Confirm and restore from `emuNAND_original.bin`
+1. Open EmuNAND9 (This can sometimes take a few tries)
+2. Select the "Complete EmuNAND setup" option
+3. Ignore the starter.bin prompt and press A to continue
+4. Confirm and wait for it to finish
+5. Press Select on the main menu to eject your SD card
+6. Put your SD card in your computer, then copy all your files back into it including emunand_original.bin
+7. Reinsert your SD card into your 3DS, then press B
+8. Go to Inject file to emunand option and find option of emunand.bin
 
 #####Section V - Finalizing setup
 
-1. Reinsert your SD card into your 3DS
 2. From EmuNAND Manager Options, make a backup of SysNAND to sysNAND.bin
 3. Press Select on the main menu to eject your SD card, then put it in your computer
 4. Rename sysNAND.bin to sysNAND-A9LHAX.bin, sysNAND.bin.sha sysNAND-A9LHAX.bin.sha, and copy both to a safe location on your computer; this is a SysNAND backup containing arm9loaderhax 
