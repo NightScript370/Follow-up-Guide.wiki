@@ -45,37 +45,6 @@ We will also setup the ability to launch Decrypt9 from arm9loaderhax, giving us 
 2. Copy `EmuNAND9.bin` from the EmuNAND9 zip to the `/a9lh/` folder on your SD card
 2. Copy your `emuNAND_original.bin` backups from Section I to the root of your SD card
 
-##### Section II - Installing arm9loaderhax
-
-12. Reinsert your SD card into your 3DS
-13. Get into the Homebrew Launcher on SysNAND through the entrypoint of your choice
-13. Launch SafeA9LHInstaller
-14. "Exploiting arm9" should be nearly instant, if you get stuck restart and try again
-14. Select Full Install
-15. The installer will now install arm9loaderhax on your device (this is very fast)
-16. Your 3DS should reboot into the homemenu. If you get a black screen, [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_sys_a9lh).
-
-##### Section III - Copying RedNAND data to SysNAND
-
-11. Reboot, then open Decrypt9 from arm9loaderhax by holding Start on boot
-1. Go to "SysNAND Options"
-1. Go to "SysNAND Backup/Restore..."
-2. Select "NAND Restore **(keep a9lh)**"
-3. Confirm and restore from `emuNAND_original.bin`
-
-##### Section IV - Removing RedNAND from your SD
-
-2. Press Select on the main menu to eject your SD card
-4. Delete `emuNAND_original.bin` from the root of your SD card
-3. **Backup every file on your SD card to a folder on your computer, all files will be deleted in the next step**    
-(if you followed Part 3 of this guide, you can delete the SD card backup from that - this will replace it)
-0. Reinsert your SD card into your 3DS.
-2. Hold Y on boot to launch EmuNAND9
-4. Go to "SD Format Options", then "Format SD..."
-5. Select the "Format SD Without EmuNAND" option
-6. Press Select on the main menu to eject your SD card
-9. Put your SD card in your computer, then copy all your files back into it
-
 ##### Section V - Finalising setup
 
 15. From EmuNAND Manager Options, make a backup of SysNAND to `sysNAND.bin`
