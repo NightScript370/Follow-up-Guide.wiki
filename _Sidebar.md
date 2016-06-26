@@ -1,3 +1,5 @@
+**Currently, this is a work in progress so some links may not work.**
+
 [Home](https://github.com/maorninja/Guide/wiki)    
 [FAQ](https://github.com/maorninja/Guide/wiki/FAQ)    
 [Help](https://github.com/maorninja/Guide/wiki/Troubleshooting)    
