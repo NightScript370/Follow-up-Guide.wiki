@@ -1,6 +1,6 @@
 **If you currently have Updated SysNAND + Cakes/ReiNAND/SaltFW and want to switch to Updated SysNAND + Luma3DS, just follow "Preparatory work."**
 
-**If you currently have EmuNAND + Gateway/DSTWO+ and want to switch to Updated SysNAND + Luma3DS, follow Preparatory work, [Copy RedNAND to SysNAND](https://github.com/Plailect/Guide/wiki/Part-5-(arm9loaderhax)#section-iv---copying-rednand-data-to-sysnand), [Removing RedNAND] and [Convert .3ds to .cia](https://github.com/maorninja/Guide/wiki/Convert-.3ds-to-.cia).**
+**If you currently have EmuNAND + Gateway/DSTWO+ and want to switch to Updated SysNAND + Luma3DS, follow Preparatory work, [Copy RedNAND to SysNAND](https://github.com/Plailect/Guide/wiki/Part-5-(arm9loaderhax)#section-iv---copying-rednand-data-to-sysnand), [Removing RedNAND](https://github.com/Plailect/Guide/wiki/Part-5-(arm9loaderhax)#section-v---removing-rednand-from-your-sd) and [Convert .3ds to .cia](https://github.com/maorninja/Guide/wiki/Convert-.3ds-to-.cia).**
 
 **If you used an old revision of this page (and already have Updated SysNAND + Luma3DS), you may only have the ability to launch Decrypt9, if you would like to switch to the new method, download the latest Luma3DS version and follow "Preparatory work."**
 
