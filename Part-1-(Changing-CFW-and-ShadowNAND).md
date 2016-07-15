@@ -10,7 +10,7 @@ Gateway and DSTWO, however, are like Decrypt9 and a CFW with it. They require a 
 
 Currently, Luma3DS supports Region Free patches, which enable users to install games from any region without any extra modification or steps, and AGB_FIRM/TWL_FIRM patches, which enable users to use installed GBA games and DSi homebrew without manually patching files.
 
-During the process, we'll be installing ShadowNAND, a CFW in your NAND that lets you boot without your SD card.
+During the process, we'll be installing ShadowNAND (a CFW in your NAND that lets you boot without your SD card), HourGlass9 (a A9LH NAND tool), FBI (A .CIA manager and installer), EmuNAND9 (A full SD card tool), SafeMode9 (A full NAND decryption tool) and Decrypt9WIP (A Full NAND tool).
 
 **If you currently have Updated SysNAND and want to switch to a different CFW, each link contains instructions for switching to it from the other.**
 
