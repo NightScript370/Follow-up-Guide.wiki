@@ -4,7 +4,9 @@
 
 **If you used an old revision of this page (and already have Updated SysNAND + Luma3DS), you may only have the ability to launch Decrypt9, if you would like to switch to the new method, download the latest Luma3DS version and follow "Preparatory work."**
 
-We will also setup the ability to launch HourGlass9 from ShadowNAND, giving us the ability to unbrick our SysNAND from situations that would normally brick us by restoring from backup.
+Currently, Luma3DS supports Region Free patches, which enable users to install games from any region without any extra modification or steps, and AGB_FIRM/TWL_FIRM patches, which enable users to use installed GBA games and DSi homebrew without manually patching files.
+
+During the process, we'll be installing ShadowNAND (a CFW in your NAND that lets you boot without your SD card), HourGlass9 (a A9LH NAND tool), FBI (A .CIA manager and installer), EmuNAND9 (A full SD card tool), SafeMode9 (A full NAND decryption tool) and Decrypt9WIP (A Full NAND tool).
 
 #### What you need
 
@@ -61,6 +63,9 @@ We will also setup the ability to launch HourGlass9 from ShadowNAND, giving us t
 2. Navigate to `FBI-233N-DARK-Fixed.cia`
 3. Press `A` to Install
 
+If all goes correctly, you can now boot without an SD card and FBI will be installed to NAND
+
+You can now boot without an SD card.
 You will now boot a Custom Firmware based SysNAND by default.    
 You can now hold Select on boot to launch the Luma3DS configuration menu.    
 You can now hold Start on boot to launch HourGlass9, an arm9loaderhax safe NAND tool.    
