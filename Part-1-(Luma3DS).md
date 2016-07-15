@@ -13,7 +13,7 @@ We will also setup the ability to launch HourGlass9 from ShadowNAND, giving us t
 * The latest release of [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
 * The latest release of [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases) 
 * The latest release of [FBI](https://3ds.secretalgorithm.com/FBI-233NB-DARK.cia)
-* The latest release of [CTRBootmanager9](https://github.com/RShadowhand/CtrBootManager/releases/tag/v2.0) (Actual one made for luma3ds in a few seconds)
+* The latest release of [CTRBootmanager9](https://github.com/maorninja/CTRBootManager9/blob/master/Luma3DS.zip?raw=true) 
 * The latest release of [ShadowNAND](https://github.com/RShadowhand/ShadowNAND/releases/latest)
 * The latest release of [ShadowNAND Installer](https://github.com/RShadowhand/ShadowNAND_Installer/releases/latest)
 * The latest release of [SafeMode9](https://github.com/d0k3/GodMode9/releases)
