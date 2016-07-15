@@ -10,6 +10,8 @@ Gateway and DSTWO, however, are like Decrypt9 and a CFW with it. They require a 
 
 Currently, Luma3DS supports Region Free patches, which enable users to install games from any region without any extra modification or steps, and AGB_FIRM/TWL_FIRM patches, which enable users to use installed GBA games and DSi homebrew without manually patching files.
 
+During the process, we'll be installing ShadowNAND, a CFW in your NAND.
+
 **If you followed an old version of this guide that did not include Updated SysNAND and want to switch to Updated SysNAND + Luma3DS/CakesFW, just restore your SysNAND from a pre-arm9loaderhax SysNAND backup *(such as `sysNAND_original.bin`)* using Decrypt9 and follow all of one of these Parts.**
 
 **If you currently have Updated SysNAND and want to switch to a different CFW, each link contains instructions for switching to it from the other.**
@@ -20,7 +22,6 @@ Currently, Luma3DS supports Region Free patches, which enable users to install g
 <tr><td>Intermediate</td><td><a href="https://github.com/maorninja/Guide/wiki/Part-1-(ReiNAND)">ReiNAND</a> (Recommended on New 3DS)</td></tr>
 <tr><td rowspan="2">Flashcart</td><td><a href="https://github.com/maorninja/Guide/wiki/Part-1-(Gateway)">Gateway</a> </td></tr>
 <tr><td><a href="https://github.com/maorninja/Guide/wiki/Part-1-(DSTWO)">DSTWO Plus</a> (Old 3DS users only)</td></tr>
-<tr><td rowspan="2">Advanced</td><td><a href="https://github.com/maorninja/Guide/wiki/Part-1-(CakesFW)">CakesFW</a> </td></tr>
-<tr><td><a href="https://github.com/maorninja/Guide/wiki/Part-1-(cobernik)">Cobernik</a> (Link doesn't work yet)</td></tr></table>
+<tr><td rowspan="2">Advanced</td><td><a href="https://github.com/maorninja/Guide/wiki/Part-1-(CakesFW)">CakesFW</a> </td></tr></table>
 
 Be advised that AuReiNand has officially changed its name to Luma3DS.
