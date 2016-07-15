@@ -15,6 +15,7 @@ During the process, we'll be installing ShadowNAND (a CFW in your NAND that lets
 * The latest release of [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
 * The latest release of [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases) 
 * The latest release of [FBI](https://3ds.secretalgorithm.com/FBI-233NB-DARK.cia)
+* The latest release of [ftpd](https://3ds.secretalgorithm.com/ntpd.cia)
 * The latest release of [CTRBootmanager9](https://github.com/maorninja/CTRBootManager9/blob/master/Luma3DS.zip?raw=true) 
 * The latest release of [ShadowNAND](https://github.com/RShadowhand/ShadowNAND/releases/latest)
 * The latest release of [ShadowNAND Installer](https://github.com/RShadowhand/ShadowNAND_Installer/releases/latest)
@@ -30,7 +31,7 @@ During the process, we'll be installing ShadowNAND (a CFW in your NAND that lets
 3. Copy `Hourglass9.bin` from the Hourglass9 zip to the `/homebrew/3ds/payloads/` folder on your SD card and rename `Hourglass9.bin` to `start_Hourglass9.bin`
 4. Copy `EmuNAND9.bin` from the EmuNAND9 zip to the `/homebrew/3ds/payloads/` folder on your SD card and rename `EmuNAND9.bin` to `y_EmuNAND9.bin`
 5. Copy `boot.bin` to `/homebrew/3ds/`
-6. Copy `FBI-233NB-DARK.cia` to `SD:\homebrew\3ds\cia\`
+6. Copy `FBI-233NB-DARK.cia` and `ntpd.cia` to `SD:\homebrew\3ds\cia\`
 7. Copy `bootmgr.bin` and `bootmgr.cfg` from the CTRBootmanager9 zip to `SD:/homebrew/3ds/`
 8. Copy `payload_stage1.bin`, `payload_stage2.bin` and `payload_altstage2.bin` from the ShadowNAND zip to the `SD:\homebrew\3ds\ShadowNAND_Installer` folder on your SD card
 9. Copy the contents of `data_input_v2.zip` to the `SD:\homebrew\3ds\ShadowNAND_Installer` folder on your SD card
@@ -59,9 +60,11 @@ During the process, we'll be installing ShadowNAND (a CFW in your NAND that lets
 
 ##### Section IV - Finalizing Steps
 
-1. Go to FBI
+1. Go to Health and Safety (Which is FBI)
 2. Navigate to `FBI-233NB-DARK.cia`
 3. Press `A` to Install
+4. Navigate to `ntpd.cia`
+5. Press `A` to Install
 
 If all goes correctly, you can now boot without an SD card and FBI will be installed to NAND
 
