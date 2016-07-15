@@ -24,7 +24,7 @@ What we will be doing is first renaming our original boot.bin so you don't lose 
 6. Rename `DevMenu_Nand.cia` to `000400000FF40002.cia`.
 7. Copy `000400000FF40002.cia` and `000400000FF40102.cia` to the updates folder on your SD card.
 8. Copy `sysupdater.cia` to the root of your SD card.
-9. On your SD card, rename `sdmc:/homebrew/3ds/boot.bin` to boot_old.bin
+9. On your SD card, rename `sdmc:/homebrew/3ds/boot.bin` to `boot_old.bin`
 9. Copy `boot.bin` to `sdmc:/homebrew/3ds/boot.bin`
 10. Copy the contents of `Luma3DSv5.5.7z` to the root of your SD card.
 10. Eject your SD card from your PC and put in into your 3DS.
@@ -45,3 +45,5 @@ What we will be doing is first renaming our original boot.bin so you don't lose 
 6. Wait and *DO NOT* touch anything. The app will tell you when it is done (It takes less than 5 minutes). Once the app says it is done, wait, it will reboot automatically.
 7. Go to System Settings. On the bottom right on the top screen, it should say `Sys. 0.0.0-0U`
 8. Update to the latest version using system settings.
+9. Power off your 3DS and connect it to your PC
+10. Delete `sdmc:/homebrew/3ds/boot.bin` and rename `sdmc:/homebrew/3ds/boot_old.bin` to `sdmc:/homebrew/3ds/boot.bin`
