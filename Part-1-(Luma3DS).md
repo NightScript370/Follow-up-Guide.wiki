@@ -60,7 +60,7 @@ During the process, we'll be installing ShadowNAND (a CFW in your NAND that lets
 
 ##### Section IV - Finalizing Steps
 
-1. Go to Health and Safety (Which is FBI)
+1. Launch FBI
 2. Navigate to `FBI-233NB-DARK.cia`
 3. Press `A` to Install
 4. Navigate to `ntpd.cia`
@@ -68,9 +68,9 @@ During the process, we'll be installing ShadowNAND (a CFW in your NAND that lets
 
 If all goes correctly, you can now boot without an SD card and FBI will be installed to NAND
 
-You can now boot without an SD card.
-You will now boot a Custom Firmware based SysNAND by default.    
+You can now boot without an SD card.          
+You can now hold Down on the D-pad to launch CTRBootmanager9, a boot manager for ShadowNAND                      
 You can now hold Select on boot to launch the Luma3DS configuration menu.    
 You can now hold Start on boot to launch HourGlass9, an arm9loaderhax safe NAND tool.    
 You can now hold Y on boot to launch EmuNAND9, a full featured RedNAND and SD management tool.    
-You can now hold X on boot to launch Decrypt9, a full featured NAND + decryption tool which can also be used to [convert a physical game cart](https://www.reddit.com/r/3dshacks/comments/4qgap3/) to an installable file.
+You can now hold X on boot to launch Decrypt9, a full featured NAND + decryption tool which can also be used to [convert a physical game cart](https://www.reddit.com/r/3dshacks/comments/4qgap3/) to an installable file.      
