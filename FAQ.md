@@ -18,6 +18,7 @@ Luma3DS isn't the only CFW. The guide's purpose is to show you how to show your 
 
 Because it doesn't support payload chainloading on it's own.
 
-##Can I boot other CFW that isn't mention here?
+##Whats the difference between a softbrick and a hard brick?
 
-They don't support A9LH/ShadowNAND.
+Softbrick: Ususally occurs when downgrading (Part 2). Solved by holding L+R+A+Up on D-pad.        
+Hardbrick: A brick in the system's files that are up to date. If you brick on part 1, get a hardmod. If you brick on part 3, can be recovered by restoring a NAND backup.
