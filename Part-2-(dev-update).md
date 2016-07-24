@@ -24,20 +24,27 @@ What we will be doing is first renaming our original boot.bin so you don't lose 
 6. Rename `DevMenu_Nand.cia` to `000400000FF40002.cia`.
 7. Copy `000400000FF40002.cia` and `000400000FF40102.cia` to the updates folder on your SD card.
 8. Copy `sysupdater.cia` to the root of your SD card.
-9. On your SD card, rename `sdmc:/homebrew/3ds/boot.bin` to `boot_old.bin`
-9. Copy `boot.bin` to `sdmc:/homebrew/3ds/boot.bin`
-10. Copy the contents of `Luma3DSv5.5.7z` to the root of your SD card.
-10. Eject your SD card from your PC and put in into your 3DS.
+9. Rename your `luma` folder to `luma_old`
+10. On your SD card, rename `sdmc:/homebrew/3ds/boot.bin` to `boot_old.bin`
+11. Copy `boot.bin` to `sdmc:/homebrew/3ds/boot.bin`
+12. Copy the contents of `Luma3DSv5.5.7z` to the root of your SD card.
+13. Eject your SD card from your PC and put in into your 3DS.
 
 <h5>Section II - Configuring Developer Luma3DS</h5>
 
-1. Hold Select on boot.
-2. On Dev. Features, press the `A` button twice.
-3. Press Start
+1. Hold select on boot to enter the Luma3DS menu.     
+2. Use the A button and the D-Pad to turn on the following:    
+ + "Autoboot SysNAND"
+ + "SysNAND is updated"
+ + "Force A9LH detection"
+ + "Show current NAND in System Settings"
+ + "Show GBA boot screen in patched AGB_FIRM"
+ + "Developer features"
+3. Press Start to save and reboot
 
 <h5>Section III - Getting tools</h5>
 
-1. Go to Health and Safety (Which is now FBI).
+1. Go to FBI.
 2. Press SD and navigate to sysupdater.cia
 3. Press `A` to install.
 4. Launch `sysupdater`.
