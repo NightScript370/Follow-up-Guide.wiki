@@ -10,7 +10,7 @@ During the process, we'll be installing ShadowNAND (a CFW in your NAND that lets
 
 #### What you need
 
-* The latest release of [Luma3DS](https://github.com/maorninja/Luma3DS/blob/master/boot.bin?raw=true)
+* The latest release of [Luma3DS](http://luma3ds.ericchu.net/latest/homebrew/3ds/boot.bin)
 * The latest release of [HourGlass9](https://github.com/d0k3/Hourglass9/releases/)
 * The latest release of [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
 * The latest release of [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases) 
@@ -27,9 +27,9 @@ During the process, we'll be installing ShadowNAND (a CFW in your NAND that lets
 ##### Section I - Preparatory work
 
 1. Copy `ShadowNAND_Installer.bin` from ShadowNAND Installer to the root of your SD card and to `/homebrew/3ds/payloads/`.
-2. Copy `Decrypt9WIP.bin` from the Decrypt9WIP zip to the `/homebrew/3ds/payloads/` folder on your SD card and rename `Decrypt9WIP.bin` to `x_Decrypt9WIP.bin`
-3. Copy `Hourglass9.bin` from the Hourglass9 zip to the `/homebrew/3ds/payloads/` folder on your SD card and rename `Hourglass9.bin` to `start_Hourglass9.bin`
-4. Copy `EmuNAND9.bin` from the EmuNAND9 zip to the `/homebrew/3ds/payloads/` folder on your SD card and rename `EmuNAND9.bin` to `y_EmuNAND9.bin`
+2. Copy `Decrypt9WIP.bin` from the Decrypt9WIP zip to the `/homebrew/3ds/payloads/` and `/luma/payloads/` folders on your SD card and rename `Decrypt9WIP.bin` to `x_Decrypt9WIP.bin`
+3. Copy `Hourglass9.bin` from the Hourglass9 zip to the `/homebrew/3ds/payloads/` and `/luma/payloads/` folders on your SD card and rename `Hourglass9.bin` to `start_Hourglass9.bin`
+4. Copy `EmuNAND9.bin` from the EmuNAND9 zip to the `/homebrew/3ds/payloads/` and `/luma/payloads/` folders on your SD card and rename `EmuNAND9.bin` to `y_EmuNAND9.bin`
 5. Copy `boot.bin` to `/homebrew/3ds/`
 6. Copy `FBI-233NB-DARK.cia` and `ntpd.cia` to `SD:\homebrew\3ds\cia\`
 7. Copy `bootmgr.bin` and `bootmgr.cfg` from the CTRBootmanager9 zip to `SD:/homebrew/3ds/`
