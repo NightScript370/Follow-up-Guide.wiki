@@ -12,7 +12,8 @@ What we will be doing is first renaming our original boot.bin so you don't lose 
 * The latest release of [Luma3DS](https://github.com/AuroraWright/Luma3DS)
 * The latest release of [sysupdater](http://filetrip.net/dl?HMzG1CwTry)
 * [Dev & Factory Titles](https://mega.nz/#!A5MmGIyQ!mYXQXktfiOnp-o7e3wemkI2If3Fa0i4c19FP_JCKOL8)
-* Retail Encrypted DevApps (No link look on "that 3DS ISO Site")
+* [Retail Encrypted DevApps](https://mega.nz/#!GJxQGSjA!GzDUVh6mBkkCMQ8wTVztrtlESsTq4gQTtLhTvRSZgPU)
+
 
 ##Instructions
 
