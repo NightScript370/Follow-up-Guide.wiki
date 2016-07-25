@@ -1,3 +1,5 @@
+[Go to 3DS Hacks](http://forums.nintendo3dshacking.rf.gd/board/)
+
 **Read all of the introductory pages before proceeding.**
 
 **Before beginning the guide, you must know the risks of 3DS hacking: EVERY time you modify your system, there is always the potential for an UNRECOVERABLE brick. They're rare, but still a possibility so make sure you follow ALL directions EXACTLY. If you hard brick, you can always restore a backup with Hourglass9. If you soft brick and are using SaltFW or Luma3DS (Not ShadowNAND's miniCFW), Hold L+R+A+Up on the D-pad and accept the update. However, If you brick during installing ShadowNAND, you'll need to get a [hardmod](https://gbatemp.net/threads/tutorial-noob-friendly-nand-dumping-2ds-3ds-3ds-xl-n3ds-n3ds-xl.414498/). Make sure to restore a A9LH backup when you do a hardmod**
