@@ -17,11 +17,11 @@ During the process, we'll be installing ShadowNAND (a CFW in your NAND that lets
 **If you currently want to keep Luma3DS, follow the Luma3DS guide.**
 
 <table><tr><th>Categories</th><th>List of CFW that will work with it</th></tr>
-<tr><td rowspan="2">Beginner</td><td><a href="https://github.com/maorninja/Guide/wiki/Part-1-(Luma3DS)">Luma3DS</a> </td></tr>
-<tr><td><a href="https://github.com/maorninja/Guide/wiki/Part-1-(SaltFW)">SaltFW</a></td></tr>
-<tr><td>Intermediate</td><td><a href="https://github.com/maorninja/Guide/wiki/Part-1-(ReiNAND)">ReiNAND</a> (Recommended on New 3DS)</td></tr>
-<tr><td rowspan="2">Flashcart</td><td><a href="https://github.com/maorninja/Guide/wiki/Part-1-(Gateway)">Gateway</a> </td></tr>
-<tr><td><a href="https://github.com/maorninja/Guide/wiki/Part-1-(DSTWO)">DSTWO Plus</a> (Old 3DS users only)</td></tr>
-<tr><td rowspan="2">Advanced</td><td><a href="https://github.com/maorninja/Guide/wiki/Part-1-(CakesFW)">CakesFW</a> </td></tr></table>
+<tr><td rowspan="2">Beginner</td><td><a href="https://github.com/maorninja/follow-up-Guide/wiki/Part-1-(Luma3DS)">Luma3DS</a> </td></tr>
+<tr><td><a href="https://github.com/maorninja/follow-up-Guide/wiki/Part-1-(SaltFW)">SaltFW</a></td></tr>
+<tr><td>Intermediate</td><td><a href="https://github.com/maorninja/follow-up-Guide/wiki/Part-1-(ReiNAND)">ReiNAND</a> (Recommended on New 3DS)</td></tr>
+<tr><td rowspan="2">Flashcart</td><td><a href="https://github.com/maorninja/follow-up-Guide/wiki/Part-1-(Gateway)">Gateway</a> </td></tr>
+<tr><td><a href="https://github.com/maorninja/follow-up-Guide/wiki/Part-1-(DSTWO)">DSTWO Plus</a> (Old 3DS users only)</td></tr>
+<tr><td rowspan="2">Advanced</td><td><a href="https://github.com/maorninja/follow-up-Guide/wiki/Part-1-(CakesFW)">CakesFW</a> </td></tr></table>
 
 Be advised that AuReiNand has officially changed its name to Luma3DS.
